@@ -1,4 +1,5 @@
 import preloadedCampusBundleJson from "../data/preloaded-campus-bundle.json";
+import campusBundleRefresh from "../data/campus-bundle-refresh.json";
 import { chartDataset, type CampusSnapshot, type ComparisonFilters, type Period, type KpiCard, type KpiKey, getMetricLabel } from "./mock-data";
 
 export type MetricField = "attendance" | "volunteers" | "first_time_guests" | "salvations" | "kids" | "growth_track" | "baptism";
@@ -54,6 +55,7 @@ type ExecutiveReportLens = (typeof executiveReportLenses)[number] | "Seasonality
 type MetricsStoragePayload = {
   importedAt: string;
   metrics: SundayMetric[];
+  bundleRefreshes?: string[];
 };
 
 const STORAGE_KEY = "church-dashboard-imported-metrics";
@@ -107,6 +109,7 @@ export function saveImportedMetrics(metrics: SundayMetric[]) {
   const payload: MetricsStoragePayload = {
     importedAt: new Date().toISOString(),
     metrics,
+    bundleRefreshes: campusBundleRefresh.revisions.map((revision: { id: string }) => revision.id),
   };
 
   window.localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
@@ -187,15 +190,37 @@ export function readImportedMetrics(): SundayMetric[] {
       return [];
     }
 
-    const importedMetrics = payload.metrics.filter(isSundayMetric);
+    const importedMetrics = payload.metrics.filter(isSundayMetric).map((metric) => ({ ...metric }));
+    const revisions = campusBundleRefresh.revisions as Array<{
+      id: string;
+      corrections: Array<{ key: string; field: MetricField; previous: number; value: number }>;
+    }>;
+    const applied = new Set(payload.bundleRefreshes ?? []);
+    const byKey = new Map(importedMetrics.map((metric) => [getMetricMergeKey(metric), metric]));
+    let refreshed = false;
+    for (const revision of revisions) {
+      if (applied.has(revision.id)) continue;
+      // Preserve custom edits and newer imports; replace only known old bundle values.
+      if (Date.parse(payload.importedAt) < Date.parse(revision.id)) {
+        for (const correction of revision.corrections) {
+          const metric = byKey.get(correction.key);
+          if (metric && hasMetricField(metric, correction.field) && metric[correction.field] === correction.previous) {
+            metric[correction.field] = correction.value;
+          }
+        }
+      }
+      applied.add(revision.id);
+      refreshed = true;
+    }
     const { metrics: repairedMetrics, changed } = sanitizeImportedMetrics(importedMetrics);
 
-    if (changed) {
+    if (changed || refreshed) {
       window.localStorage.setItem(
         STORAGE_KEY,
         JSON.stringify({
           ...payload,
           metrics: repairedMetrics,
+          bundleRefreshes: [...applied],
         }),
       );
     }

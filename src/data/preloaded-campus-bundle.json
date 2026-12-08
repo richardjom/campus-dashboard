@@ -54321,7 +54321,7 @@
     "notes": ""
   },
   {
-    "id": "2026-01-04-BWI",
+    "id": "2026-01-04|BWI|",
     "service_date": "2026-01-04",
     "campus": "BWI",
     "attendance": 4138,
@@ -54331,10 +54331,19 @@
     "kids": 566,
     "growth_track": 109,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-04-Columbia",
+    "id": "2026-01-04|Columbia|",
     "service_date": "2026-01-04",
     "campus": "Columbia",
     "attendance": 1637,
@@ -54344,10 +54353,19 @@
     "kids": 195,
     "growth_track": 36,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-04-Falls Church",
+    "id": "2026-01-04|Falls Church|",
     "service_date": "2026-01-04",
     "campus": "Falls Church",
     "attendance": 570,
@@ -54357,10 +54375,19 @@
     "kids": 36,
     "growth_track": 15,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-04-Flowers",
+    "id": "2026-01-04|Flowers|",
     "service_date": "2026-01-04",
     "campus": "Flowers",
     "attendance": 1043,
@@ -54370,10 +54397,19 @@
     "kids": 134,
     "growth_track": 29,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-04-Mint Hill",
+    "id": "2026-01-04|Mint Hill|",
     "service_date": "2026-01-04",
     "campus": "Mint Hill",
     "attendance": 702,
@@ -54383,10 +54419,19 @@
     "kids": 127,
     "growth_track": 9,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-04-North Meck",
+    "id": "2026-01-04|North Meck|",
     "service_date": "2026-01-04",
     "campus": "North Meck",
     "attendance": 3368,
@@ -54396,10 +54441,19 @@
     "kids": 298,
     "growth_track": 58,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-04-Silver Spring",
+    "id": "2026-01-04|Silver Spring|",
     "service_date": "2026-01-04",
     "campus": "Silver Spring",
     "attendance": 582,
@@ -54409,10 +54463,19 @@
     "kids": 69,
     "growth_track": 10,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-04-UBC",
+    "id": "2026-01-04|UBC|",
     "service_date": "2026-01-04",
     "campus": "UBC",
     "attendance": 720,
@@ -54422,10 +54485,19 @@
     "kids": 67,
     "growth_track": 15,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-11-BWI",
+    "id": "2026-01-11|BWI|",
     "service_date": "2026-01-11",
     "campus": "BWI",
     "attendance": 4701,
@@ -54435,10 +54507,19 @@
     "kids": 614,
     "growth_track": 107,
     "baptism": 83,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-11-Columbia",
+    "id": "2026-01-11|Columbia|",
     "service_date": "2026-01-11",
     "campus": "Columbia",
     "attendance": 1692,
@@ -54448,10 +54529,19 @@
     "kids": 271,
     "growth_track": 35,
     "baptism": 18,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-11-Falls Church",
+    "id": "2026-01-11|Falls Church|",
     "service_date": "2026-01-11",
     "campus": "Falls Church",
     "attendance": 611,
@@ -54461,10 +54551,19 @@
     "kids": 60,
     "growth_track": 22,
     "baptism": 11,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-11-Flowers",
+    "id": "2026-01-11|Flowers|",
     "service_date": "2026-01-11",
     "campus": "Flowers",
     "attendance": 1367,
@@ -54474,10 +54573,19 @@
     "kids": 178,
     "growth_track": 17,
     "baptism": 13,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-11-Mint Hill",
+    "id": "2026-01-11|Mint Hill|",
     "service_date": "2026-01-11",
     "campus": "Mint Hill",
     "attendance": 832,
@@ -54487,10 +54595,19 @@
     "kids": 170,
     "growth_track": 16,
     "baptism": 4,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-11-North Meck",
+    "id": "2026-01-11|North Meck|",
     "service_date": "2026-01-11",
     "campus": "North Meck",
     "attendance": 3711,
@@ -54500,10 +54617,19 @@
     "kids": 323,
     "growth_track": 49,
     "baptism": 31,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-11-Silver Spring",
+    "id": "2026-01-11|Silver Spring|",
     "service_date": "2026-01-11",
     "campus": "Silver Spring",
     "attendance": 639,
@@ -54513,10 +54639,19 @@
     "kids": 70,
     "growth_track": 15,
     "baptism": 16,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-11-UBC",
+    "id": "2026-01-11|UBC|",
     "service_date": "2026-01-11",
     "campus": "UBC",
     "attendance": 943,
@@ -54526,10 +54661,19 @@
     "kids": 83,
     "growth_track": 9,
     "baptism": 15,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-18-BWI",
+    "id": "2026-01-18|BWI|",
     "service_date": "2026-01-18",
     "campus": "BWI",
     "attendance": 3728,
@@ -54539,10 +54683,19 @@
     "kids": 477,
     "growth_track": 109,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-18-Columbia",
+    "id": "2026-01-18|Columbia|",
     "service_date": "2026-01-18",
     "campus": "Columbia",
     "attendance": 1446,
@@ -54552,10 +54705,19 @@
     "kids": 187,
     "growth_track": 47,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-18-Falls Church",
+    "id": "2026-01-18|Falls Church|",
     "service_date": "2026-01-18",
     "campus": "Falls Church",
     "attendance": 560,
@@ -54565,10 +54727,19 @@
     "kids": 55,
     "growth_track": 8,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-18-Flowers",
+    "id": "2026-01-18|Flowers|",
     "service_date": "2026-01-18",
     "campus": "Flowers",
     "attendance": 1100,
@@ -54578,10 +54749,19 @@
     "kids": 127,
     "growth_track": 20,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-18-Mint Hill",
+    "id": "2026-01-18|Mint Hill|",
     "service_date": "2026-01-18",
     "campus": "Mint Hill",
     "attendance": 643,
@@ -54591,10 +54771,19 @@
     "kids": 134,
     "growth_track": 7,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-18-North Meck",
+    "id": "2026-01-18|North Meck|",
     "service_date": "2026-01-18",
     "campus": "North Meck",
     "attendance": 2831,
@@ -54604,10 +54793,19 @@
     "kids": 234,
     "growth_track": 51,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-18-Silver Spring",
+    "id": "2026-01-18|Silver Spring|",
     "service_date": "2026-01-18",
     "campus": "Silver Spring",
     "attendance": 568,
@@ -54617,10 +54815,19 @@
     "kids": 75,
     "growth_track": 12,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-18-UBC",
+    "id": "2026-01-18|UBC|",
     "service_date": "2026-01-18",
     "campus": "UBC",
     "attendance": 740,
@@ -54630,10 +54837,19 @@
     "kids": 61,
     "growth_track": 9,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-25-BWI",
+    "id": "2026-01-25|BWI|",
     "service_date": "2026-01-25",
     "campus": "BWI",
     "attendance": 0,
@@ -54643,10 +54859,19 @@
     "kids": 0,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-25-Columbia",
+    "id": "2026-01-25|Columbia|",
     "service_date": "2026-01-25",
     "campus": "Columbia",
     "attendance": 0,
@@ -54656,10 +54881,19 @@
     "kids": 0,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-25-Falls Church",
+    "id": "2026-01-25|Falls Church|",
     "service_date": "2026-01-25",
     "campus": "Falls Church",
     "attendance": 0,
@@ -54669,10 +54903,19 @@
     "kids": 0,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-25-Flowers",
+    "id": "2026-01-25|Flowers|",
     "service_date": "2026-01-25",
     "campus": "Flowers",
     "attendance": 0,
@@ -54682,10 +54925,19 @@
     "kids": 0,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-25-Mint Hill",
+    "id": "2026-01-25|Mint Hill|",
     "service_date": "2026-01-25",
     "campus": "Mint Hill",
     "attendance": 0,
@@ -54695,10 +54947,19 @@
     "kids": 0,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-25-North Meck",
+    "id": "2026-01-25|North Meck|",
     "service_date": "2026-01-25",
     "campus": "North Meck",
     "attendance": 0,
@@ -54708,10 +54969,19 @@
     "kids": 0,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-25-Silver Spring",
+    "id": "2026-01-25|Silver Spring|",
     "service_date": "2026-01-25",
     "campus": "Silver Spring",
     "attendance": 0,
@@ -54721,10 +54991,19 @@
     "kids": 0,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-01-25-UBC",
+    "id": "2026-01-25|UBC|",
     "service_date": "2026-01-25",
     "campus": "UBC",
     "attendance": 0,
@@ -54734,10 +55013,19 @@
     "kids": 0,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-01-BWI",
+    "id": "2026-02-01|BWI|",
     "service_date": "2026-02-01",
     "campus": "BWI",
     "attendance": 4291,
@@ -54747,10 +55035,19 @@
     "kids": 580,
     "growth_track": 83,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-01-Columbia",
+    "id": "2026-02-01|Columbia|",
     "service_date": "2026-02-01",
     "campus": "Columbia",
     "attendance": 1836,
@@ -54760,10 +55057,19 @@
     "kids": 304,
     "growth_track": 26,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-01-Falls Church",
+    "id": "2026-02-01|Falls Church|",
     "service_date": "2026-02-01",
     "campus": "Falls Church",
     "attendance": 678,
@@ -54773,10 +55079,19 @@
     "kids": 51,
     "growth_track": 11,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-01-Flowers",
+    "id": "2026-02-01|Flowers|",
     "service_date": "2026-02-01",
     "campus": "Flowers",
     "attendance": 0,
@@ -54786,10 +55101,19 @@
     "kids": 0,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-01-Mint Hill",
+    "id": "2026-02-01|Mint Hill|",
     "service_date": "2026-02-01",
     "campus": "Mint Hill",
     "attendance": 0,
@@ -54799,10 +55123,19 @@
     "kids": 0,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-01-North Meck",
+    "id": "2026-02-01|North Meck|",
     "service_date": "2026-02-01",
     "campus": "North Meck",
     "attendance": 0,
@@ -54812,10 +55145,19 @@
     "kids": 0,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-01-Silver Spring",
+    "id": "2026-02-01|Silver Spring|",
     "service_date": "2026-02-01",
     "campus": "Silver Spring",
     "attendance": 0,
@@ -54825,10 +55167,19 @@
     "kids": 0,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-01-UBC",
+    "id": "2026-02-01|UBC|",
     "service_date": "2026-02-01",
     "campus": "UBC",
     "attendance": 740,
@@ -54838,10 +55189,19 @@
     "kids": 58,
     "growth_track": 15,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-08-BWI",
+    "id": "2026-02-08|BWI|",
     "service_date": "2026-02-08",
     "campus": "BWI",
     "attendance": 3798,
@@ -54851,10 +55211,19 @@
     "kids": 467,
     "growth_track": 71,
     "baptism": 50,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-08-Columbia",
+    "id": "2026-02-08|Columbia|",
     "service_date": "2026-02-08",
     "campus": "Columbia",
     "attendance": 1398,
@@ -54864,10 +55233,19 @@
     "kids": 197,
     "growth_track": 26,
     "baptism": 15,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-08-Falls Church",
+    "id": "2026-02-08|Falls Church|",
     "service_date": "2026-02-08",
     "campus": "Falls Church",
     "attendance": 537,
@@ -54877,10 +55255,19 @@
     "kids": 48,
     "growth_track": 8,
     "baptism": 4,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-08-Flowers",
+    "id": "2026-02-08|Flowers|",
     "service_date": "2026-02-08",
     "campus": "Flowers",
     "attendance": 991,
@@ -54890,10 +55277,19 @@
     "kids": 129,
     "growth_track": 9,
     "baptism": 7,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-08-Mint Hill",
+    "id": "2026-02-08|Mint Hill|",
     "service_date": "2026-02-08",
     "campus": "Mint Hill",
     "attendance": 683,
@@ -54903,10 +55299,19 @@
     "kids": 133,
     "growth_track": 1,
     "baptism": 5,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-08-North Meck",
+    "id": "2026-02-08|North Meck|",
     "service_date": "2026-02-08",
     "campus": "North Meck",
     "attendance": 3111,
@@ -54916,10 +55321,19 @@
     "kids": 291,
     "growth_track": 36,
     "baptism": 11,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-08-Silver Spring",
+    "id": "2026-02-08|Silver Spring|",
     "service_date": "2026-02-08",
     "campus": "Silver Spring",
     "attendance": 504,
@@ -54929,10 +55343,19 @@
     "kids": 63,
     "growth_track": 5,
     "baptism": 4,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-08-UBC",
+    "id": "2026-02-08|UBC|",
     "service_date": "2026-02-08",
     "campus": "UBC",
     "attendance": 728,
@@ -54942,10 +55365,19 @@
     "kids": 74,
     "growth_track": 9,
     "baptism": 4,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-15-BWI",
+    "id": "2026-02-15|BWI|",
     "service_date": "2026-02-15",
     "campus": "BWI",
     "attendance": 3616,
@@ -54955,10 +55387,19 @@
     "kids": 494,
     "growth_track": 65,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-15-Columbia",
+    "id": "2026-02-15|Columbia|",
     "service_date": "2026-02-15",
     "campus": "Columbia",
     "attendance": 1258,
@@ -54968,10 +55409,19 @@
     "kids": 190,
     "growth_track": 16,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-15-Falls Church",
+    "id": "2026-02-15|Falls Church|",
     "service_date": "2026-02-15",
     "campus": "Falls Church",
     "attendance": 572,
@@ -54981,10 +55431,19 @@
     "kids": 44,
     "growth_track": 10,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-15-Flowers",
+    "id": "2026-02-15|Flowers|",
     "service_date": "2026-02-15",
     "campus": "Flowers",
     "attendance": 906,
@@ -54994,10 +55453,19 @@
     "kids": 146,
     "growth_track": 6,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-15-Mint Hill",
+    "id": "2026-02-15|Mint Hill|",
     "service_date": "2026-02-15",
     "campus": "Mint Hill",
     "attendance": 581,
@@ -55007,10 +55475,19 @@
     "kids": 122,
     "growth_track": 7,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-15-North Meck",
+    "id": "2026-02-15|North Meck|",
     "service_date": "2026-02-15",
     "campus": "North Meck",
     "attendance": 2626,
@@ -55020,10 +55497,19 @@
     "kids": 206,
     "growth_track": 37,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-15-Silver Spring",
+    "id": "2026-02-15|Silver Spring|",
     "service_date": "2026-02-15",
     "campus": "Silver Spring",
     "attendance": 505,
@@ -55033,10 +55519,19 @@
     "kids": 53,
     "growth_track": 4,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-15-UBC",
+    "id": "2026-02-15|UBC|",
     "service_date": "2026-02-15",
     "campus": "UBC",
     "attendance": 632,
@@ -55046,10 +55541,19 @@
     "kids": 75,
     "growth_track": 7,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-22-BWI",
+    "id": "2026-02-22|BWI|",
     "service_date": "2026-02-22",
     "campus": "BWI",
     "attendance": 3169,
@@ -55059,10 +55563,19 @@
     "kids": 415,
     "growth_track": 98,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-22-Columbia",
+    "id": "2026-02-22|Columbia|",
     "service_date": "2026-02-22",
     "campus": "Columbia",
     "attendance": 1156,
@@ -55072,10 +55585,19 @@
     "kids": 174,
     "growth_track": 23,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-22-Falls Church",
+    "id": "2026-02-22|Falls Church|",
     "service_date": "2026-02-22",
     "campus": "Falls Church",
     "attendance": 500,
@@ -55085,10 +55607,19 @@
     "kids": 53,
     "growth_track": 10,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-22-Flowers",
+    "id": "2026-02-22|Flowers|",
     "service_date": "2026-02-22",
     "campus": "Flowers",
     "attendance": 868,
@@ -55098,10 +55629,19 @@
     "kids": 107,
     "growth_track": 8,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-22-Mint Hill",
+    "id": "2026-02-22|Mint Hill|",
     "service_date": "2026-02-22",
     "campus": "Mint Hill",
     "attendance": 658,
@@ -55111,10 +55651,19 @@
     "kids": 134,
     "growth_track": 12,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-22-North Meck",
+    "id": "2026-02-22|North Meck|",
     "service_date": "2026-02-22",
     "campus": "North Meck",
     "attendance": 3034,
@@ -55124,10 +55673,19 @@
     "kids": 273,
     "growth_track": 56,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-22-Silver Spring",
+    "id": "2026-02-22|Silver Spring|",
     "service_date": "2026-02-22",
     "campus": "Silver Spring",
     "attendance": 456,
@@ -55137,10 +55695,19 @@
     "kids": 45,
     "growth_track": 8,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-02-22-UBC",
+    "id": "2026-02-22|UBC|",
     "service_date": "2026-02-22",
     "campus": "UBC",
     "attendance": 614,
@@ -55150,10 +55717,19 @@
     "kids": 89,
     "growth_track": 10,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-01-BWI",
+    "id": "2026-03-01|BWI|",
     "service_date": "2026-03-01",
     "campus": "BWI",
     "attendance": 3689,
@@ -55163,10 +55739,19 @@
     "kids": 475,
     "growth_track": 38,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-01-Columbia",
+    "id": "2026-03-01|Columbia|",
     "service_date": "2026-03-01",
     "campus": "Columbia",
     "attendance": 1350,
@@ -55176,10 +55761,19 @@
     "kids": 192,
     "growth_track": 11,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-01-Falls Church",
+    "id": "2026-03-01|Falls Church|",
     "service_date": "2026-03-01",
     "campus": "Falls Church",
     "attendance": 516,
@@ -55189,10 +55783,19 @@
     "kids": 49,
     "growth_track": 3,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-01-Flowers",
+    "id": "2026-03-01|Flowers|",
     "service_date": "2026-03-01",
     "campus": "Flowers",
     "attendance": 1032,
@@ -55202,10 +55805,19 @@
     "kids": 120,
     "growth_track": 6,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-01-Mint Hill",
+    "id": "2026-03-01|Mint Hill|",
     "service_date": "2026-03-01",
     "campus": "Mint Hill",
     "attendance": 692,
@@ -55215,10 +55827,19 @@
     "kids": 153,
     "growth_track": 15,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-01-North Meck",
+    "id": "2026-03-01|North Meck|",
     "service_date": "2026-03-01",
     "campus": "North Meck",
     "attendance": 2863,
@@ -55228,10 +55849,19 @@
     "kids": 284,
     "growth_track": 44,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-01-Silver Spring",
+    "id": "2026-03-01|Silver Spring|",
     "service_date": "2026-03-01",
     "campus": "Silver Spring",
     "attendance": 507,
@@ -55241,10 +55871,19 @@
     "kids": 57,
     "growth_track": 6,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-01-UBC",
+    "id": "2026-03-01|UBC|",
     "service_date": "2026-03-01",
     "campus": "UBC",
     "attendance": 641,
@@ -55254,10 +55893,19 @@
     "kids": 82,
     "growth_track": 3,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-08-BWI",
+    "id": "2026-03-08|BWI|",
     "service_date": "2026-03-08",
     "campus": "BWI",
     "attendance": 3683,
@@ -55267,10 +55915,19 @@
     "kids": 466,
     "growth_track": 34,
     "baptism": 55,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-08-Columbia",
+    "id": "2026-03-08|Columbia|",
     "service_date": "2026-03-08",
     "campus": "Columbia",
     "attendance": 1233,
@@ -55280,10 +55937,19 @@
     "kids": 165,
     "growth_track": 6,
     "baptism": 11,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-08-Falls Church",
+    "id": "2026-03-08|Falls Church|",
     "service_date": "2026-03-08",
     "campus": "Falls Church",
     "attendance": 528,
@@ -55293,10 +55959,19 @@
     "kids": 47,
     "growth_track": 1,
     "baptism": 4,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-08-Flowers",
+    "id": "2026-03-08|Flowers|",
     "service_date": "2026-03-08",
     "campus": "Flowers",
     "attendance": 855,
@@ -55306,10 +55981,19 @@
     "kids": 110,
     "growth_track": 8,
     "baptism": 6,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-08-Mint Hill",
+    "id": "2026-03-08|Mint Hill|",
     "service_date": "2026-03-08",
     "campus": "Mint Hill",
     "attendance": 687,
@@ -55319,10 +56003,19 @@
     "kids": 153,
     "growth_track": 9,
     "baptism": 10,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-08-North Meck",
+    "id": "2026-03-08|North Meck|",
     "service_date": "2026-03-08",
     "campus": "North Meck",
     "attendance": 2718,
@@ -55332,10 +56025,19 @@
     "kids": 222,
     "growth_track": 28,
     "baptism": 24,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-08-Silver Spring",
+    "id": "2026-03-08|Silver Spring|",
     "service_date": "2026-03-08",
     "campus": "Silver Spring",
     "attendance": 528,
@@ -55345,10 +56047,19 @@
     "kids": 80,
     "growth_track": 12,
     "baptism": 7,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-08-UBC",
+    "id": "2026-03-08|UBC|",
     "service_date": "2026-03-08",
     "campus": "UBC",
     "attendance": 650,
@@ -55358,10 +56069,19 @@
     "kids": 74,
     "growth_track": 9,
     "baptism": 5,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-15-BWI",
+    "id": "2026-03-15|BWI|",
     "service_date": "2026-03-15",
     "campus": "BWI",
     "attendance": 3841,
@@ -55371,10 +56091,19 @@
     "kids": 565,
     "growth_track": 46,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-15-Columbia",
+    "id": "2026-03-15|Columbia|",
     "service_date": "2026-03-15",
     "campus": "Columbia",
     "attendance": 1291,
@@ -55384,10 +56113,19 @@
     "kids": 204,
     "growth_track": 17,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-15-Falls Church",
+    "id": "2026-03-15|Falls Church|",
     "service_date": "2026-03-15",
     "campus": "Falls Church",
     "attendance": 534,
@@ -55397,10 +56135,19 @@
     "kids": 65,
     "growth_track": 5,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-15-Flowers",
+    "id": "2026-03-15|Flowers|",
     "service_date": "2026-03-15",
     "campus": "Flowers",
     "attendance": 921,
@@ -55410,10 +56157,19 @@
     "kids": 102,
     "growth_track": 7,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-15-Mint Hill",
+    "id": "2026-03-15|Mint Hill|",
     "service_date": "2026-03-15",
     "campus": "Mint Hill",
     "attendance": 671,
@@ -55423,10 +56179,19 @@
     "kids": 136,
     "growth_track": 10,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-15-North Meck",
+    "id": "2026-03-15|North Meck|",
     "service_date": "2026-03-15",
     "campus": "North Meck",
     "attendance": 2770,
@@ -55436,10 +56201,19 @@
     "kids": 250,
     "growth_track": 40,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-15-Silver Spring",
+    "id": "2026-03-15|Silver Spring|",
     "service_date": "2026-03-15",
     "campus": "Silver Spring",
     "attendance": 479,
@@ -55449,10 +56223,19 @@
     "kids": 73,
     "growth_track": 9,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-15-UBC",
+    "id": "2026-03-15|UBC|",
     "service_date": "2026-03-15",
     "campus": "UBC",
     "attendance": 766,
@@ -55462,10 +56245,19 @@
     "kids": 86,
     "growth_track": 6,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-22-BWI",
+    "id": "2026-03-22|BWI|",
     "service_date": "2026-03-22",
     "campus": "BWI",
     "attendance": 3867,
@@ -55475,10 +56267,19 @@
     "kids": 581,
     "growth_track": 66,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-22-Columbia",
+    "id": "2026-03-22|Columbia|",
     "service_date": "2026-03-22",
     "campus": "Columbia",
     "attendance": 1435,
@@ -55488,10 +56289,19 @@
     "kids": 233,
     "growth_track": 19,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-22-Falls Church",
+    "id": "2026-03-22|Falls Church|",
     "service_date": "2026-03-22",
     "campus": "Falls Church",
     "attendance": 580,
@@ -55501,10 +56311,19 @@
     "kids": 49,
     "growth_track": 10,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-22-Flowers",
+    "id": "2026-03-22|Flowers|",
     "service_date": "2026-03-22",
     "campus": "Flowers",
     "attendance": 917,
@@ -55514,10 +56333,19 @@
     "kids": 130,
     "growth_track": 15,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-22-Mint Hill",
+    "id": "2026-03-22|Mint Hill|",
     "service_date": "2026-03-22",
     "campus": "Mint Hill",
     "attendance": 678,
@@ -55527,10 +56355,19 @@
     "kids": 128,
     "growth_track": 20,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-22-North Meck",
+    "id": "2026-03-22|North Meck|",
     "service_date": "2026-03-22",
     "campus": "North Meck",
     "attendance": 3021,
@@ -55540,10 +56377,19 @@
     "kids": 262,
     "growth_track": 39,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-22-Silver Spring",
+    "id": "2026-03-22|Silver Spring|",
     "service_date": "2026-03-22",
     "campus": "Silver Spring",
     "attendance": 486,
@@ -55553,10 +56399,19 @@
     "kids": 58,
     "growth_track": 18,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-22-UBC",
+    "id": "2026-03-22|UBC|",
     "service_date": "2026-03-22",
     "campus": "UBC",
     "attendance": 707,
@@ -55566,10 +56421,19 @@
     "kids": 88,
     "growth_track": 5,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-29-BWI",
+    "id": "2026-03-29|BWI|",
     "service_date": "2026-03-29",
     "campus": "BWI",
     "attendance": 3847,
@@ -55579,10 +56443,19 @@
     "kids": 504,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-29-Columbia",
+    "id": "2026-03-29|Columbia|",
     "service_date": "2026-03-29",
     "campus": "Columbia",
     "attendance": 1266,
@@ -55592,10 +56465,19 @@
     "kids": 170,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-29-Falls Church",
+    "id": "2026-03-29|Falls Church|",
     "service_date": "2026-03-29",
     "campus": "Falls Church",
     "attendance": 541,
@@ -55605,10 +56487,19 @@
     "kids": 39,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-29-Flowers",
+    "id": "2026-03-29|Flowers|",
     "service_date": "2026-03-29",
     "campus": "Flowers",
     "attendance": 939,
@@ -55618,10 +56509,19 @@
     "kids": 115,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-29-Mint Hill",
+    "id": "2026-03-29|Mint Hill|",
     "service_date": "2026-03-29",
     "campus": "Mint Hill",
     "attendance": 642,
@@ -55631,10 +56531,19 @@
     "kids": 126,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-29-North Meck",
+    "id": "2026-03-29|North Meck|",
     "service_date": "2026-03-29",
     "campus": "North Meck",
     "attendance": 2739,
@@ -55644,10 +56553,19 @@
     "kids": 262,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-29-Silver Spring",
+    "id": "2026-03-29|Silver Spring|",
     "service_date": "2026-03-29",
     "campus": "Silver Spring",
     "attendance": 487,
@@ -55657,10 +56575,19 @@
     "kids": 55,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-03-29-UBC",
+    "id": "2026-03-29|UBC|",
     "service_date": "2026-03-29",
     "campus": "UBC",
     "attendance": 762,
@@ -55670,10 +56597,19 @@
     "kids": 107,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-03-BWI",
+    "id": "2026-04-03|BWI|",
     "service_date": "2026-04-03",
     "campus": "BWI",
     "attendance": 990,
@@ -55683,10 +56619,19 @@
     "kids": 105,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-03-Columbia",
+    "id": "2026-04-03|Columbia|",
     "service_date": "2026-04-03",
     "campus": "Columbia",
     "attendance": 409,
@@ -55696,10 +56641,19 @@
     "kids": 51,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-03-Falls Church",
+    "id": "2026-04-03|Falls Church|",
     "service_date": "2026-04-03",
     "campus": "Falls Church",
     "attendance": 0,
@@ -55709,10 +56663,19 @@
     "kids": 0,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-03-Flowers",
+    "id": "2026-04-03|Flowers|",
     "service_date": "2026-04-03",
     "campus": "Flowers",
     "attendance": 0,
@@ -55722,10 +56685,19 @@
     "kids": 0,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-03-Mint Hill",
+    "id": "2026-04-03|Mint Hill|",
     "service_date": "2026-04-03",
     "campus": "Mint Hill",
     "attendance": 0,
@@ -55735,10 +56707,19 @@
     "kids": 0,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-03-North Meck",
+    "id": "2026-04-03|North Meck|",
     "service_date": "2026-04-03",
     "campus": "North Meck",
     "attendance": 726,
@@ -55748,10 +56729,19 @@
     "kids": 62,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-03-Silver Spring",
+    "id": "2026-04-03|Silver Spring|",
     "service_date": "2026-04-03",
     "campus": "Silver Spring",
     "attendance": 0,
@@ -55761,10 +56751,19 @@
     "kids": 0,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-03-UBC",
+    "id": "2026-04-03|UBC|",
     "service_date": "2026-04-03",
     "campus": "UBC",
     "attendance": 0,
@@ -55774,10 +56773,19 @@
     "kids": 0,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-04-BWI",
+    "id": "2026-04-04|BWI|",
     "service_date": "2026-04-04",
     "campus": "BWI",
     "attendance": 1214,
@@ -55787,10 +56795,19 @@
     "kids": 148,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-04-Columbia",
+    "id": "2026-04-04|Columbia|",
     "service_date": "2026-04-04",
     "campus": "Columbia",
     "attendance": 466,
@@ -55800,10 +56817,19 @@
     "kids": 47,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-04-Falls Church",
+    "id": "2026-04-04|Falls Church|",
     "service_date": "2026-04-04",
     "campus": "Falls Church",
     "attendance": 0,
@@ -55813,10 +56839,19 @@
     "kids": 0,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-04-Flowers",
+    "id": "2026-04-04|Flowers|",
     "service_date": "2026-04-04",
     "campus": "Flowers",
     "attendance": 0,
@@ -55826,10 +56861,19 @@
     "kids": 0,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-04-Mint Hill",
+    "id": "2026-04-04|Mint Hill|",
     "service_date": "2026-04-04",
     "campus": "Mint Hill",
     "attendance": 0,
@@ -55839,10 +56883,19 @@
     "kids": 0,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-04-North Meck",
+    "id": "2026-04-04|North Meck|",
     "service_date": "2026-04-04",
     "campus": "North Meck",
     "attendance": 1085,
@@ -55852,10 +56905,19 @@
     "kids": 101,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-04-Silver Spring",
+    "id": "2026-04-04|Silver Spring|",
     "service_date": "2026-04-04",
     "campus": "Silver Spring",
     "attendance": 0,
@@ -55865,10 +56927,19 @@
     "kids": 0,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-04-UBC",
+    "id": "2026-04-04|UBC|",
     "service_date": "2026-04-04",
     "campus": "UBC",
     "attendance": 0,
@@ -55878,10 +56949,19 @@
     "kids": 0,
     "growth_track": 0,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-05-BWI",
+    "id": "2026-04-05|BWI|",
     "service_date": "2026-04-05",
     "campus": "BWI",
     "attendance": 8170,
@@ -55891,10 +56971,19 @@
     "kids": 785,
     "growth_track": 35,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-05-Columbia",
+    "id": "2026-04-05|Columbia|",
     "service_date": "2026-04-05",
     "campus": "Columbia",
     "attendance": 2544,
@@ -55904,10 +56993,19 @@
     "kids": 384,
     "growth_track": 9,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-05-Falls Church",
+    "id": "2026-04-05|Falls Church|",
     "service_date": "2026-04-05",
     "campus": "Falls Church",
     "attendance": 1252,
@@ -55917,10 +57015,19 @@
     "kids": 113,
     "growth_track": 7,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-05-Flowers",
+    "id": "2026-04-05|Flowers|",
     "service_date": "2026-04-05",
     "campus": "Flowers",
     "attendance": 1702,
@@ -55930,10 +57037,19 @@
     "kids": 215,
     "growth_track": 11,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-05-Mint Hill",
+    "id": "2026-04-05|Mint Hill|",
     "service_date": "2026-04-05",
     "campus": "Mint Hill",
     "attendance": 1190,
@@ -55943,10 +57059,19 @@
     "kids": 220,
     "growth_track": 5,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-05-North Meck",
+    "id": "2026-04-05|North Meck|",
     "service_date": "2026-04-05",
     "campus": "North Meck",
     "attendance": 4734,
@@ -55956,10 +57081,19 @@
     "kids": 420,
     "growth_track": 45,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-05-Silver Spring",
+    "id": "2026-04-05|Silver Spring|",
     "service_date": "2026-04-05",
     "campus": "Silver Spring",
     "attendance": 887,
@@ -55969,10 +57103,19 @@
     "kids": 94,
     "growth_track": 3,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-05-UBC",
+    "id": "2026-04-05|UBC|",
     "service_date": "2026-04-05",
     "campus": "UBC",
     "attendance": 1516,
@@ -55982,10 +57125,19 @@
     "kids": 184,
     "growth_track": 9,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-12-BWI",
+    "id": "2026-04-12|BWI|",
     "service_date": "2026-04-12",
     "campus": "BWI",
     "attendance": 4039,
@@ -55995,10 +57147,19 @@
     "kids": 556,
     "growth_track": 50,
     "baptism": 68,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-12-Columbia",
+    "id": "2026-04-12|Columbia|",
     "service_date": "2026-04-12",
     "campus": "Columbia",
     "attendance": 1580,
@@ -56008,10 +57169,19 @@
     "kids": 240,
     "growth_track": 23,
     "baptism": 28,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-12-Falls Church",
+    "id": "2026-04-12|Falls Church|",
     "service_date": "2026-04-12",
     "campus": "Falls Church",
     "attendance": 576,
@@ -56021,10 +57191,19 @@
     "kids": 71,
     "growth_track": 13,
     "baptism": 7,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-12-Flowers",
+    "id": "2026-04-12|Flowers|",
     "service_date": "2026-04-12",
     "campus": "Flowers",
     "attendance": 1098,
@@ -56034,10 +57213,19 @@
     "kids": 121,
     "growth_track": 16,
     "baptism": 21,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-12-Mint Hill",
+    "id": "2026-04-12|Mint Hill|",
     "service_date": "2026-04-12",
     "campus": "Mint Hill",
     "attendance": 629,
@@ -56047,10 +57235,19 @@
     "kids": 114,
     "growth_track": 9,
     "baptism": 11,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-12-North Meck",
+    "id": "2026-04-12|North Meck|",
     "service_date": "2026-04-12",
     "campus": "North Meck",
     "attendance": 2884,
@@ -56060,10 +57257,19 @@
     "kids": 255,
     "growth_track": 50,
     "baptism": 61,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-12-Silver Spring",
+    "id": "2026-04-12|Silver Spring|",
     "service_date": "2026-04-12",
     "campus": "Silver Spring",
     "attendance": 576,
@@ -56073,10 +57279,19 @@
     "kids": 81,
     "growth_track": 9,
     "baptism": 8,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-12-UBC",
+    "id": "2026-04-12|UBC|",
     "service_date": "2026-04-12",
     "campus": "UBC",
     "attendance": 811,
@@ -56086,10 +57301,19 @@
     "kids": 83,
     "growth_track": 6,
     "baptism": 14,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-19-BWI",
+    "id": "2026-04-19|BWI|",
     "service_date": "2026-04-19",
     "campus": "BWI",
     "attendance": 3779,
@@ -56099,10 +57323,19 @@
     "kids": 482,
     "growth_track": 56,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-19-Columbia",
+    "id": "2026-04-19|Columbia|",
     "service_date": "2026-04-19",
     "campus": "Columbia",
     "attendance": 1565,
@@ -56112,10 +57345,19 @@
     "kids": 238,
     "growth_track": 10,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-19-Falls Church",
+    "id": "2026-04-19|Falls Church|",
     "service_date": "2026-04-19",
     "campus": "Falls Church",
     "attendance": 636,
@@ -56125,10 +57367,19 @@
     "kids": 48,
     "growth_track": 12,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-19-Flowers",
+    "id": "2026-04-19|Flowers|",
     "service_date": "2026-04-19",
     "campus": "Flowers",
     "attendance": 1017,
@@ -56138,10 +57389,19 @@
     "kids": 126,
     "growth_track": 12,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-19-Mint Hill",
+    "id": "2026-04-19|Mint Hill|",
     "service_date": "2026-04-19",
     "campus": "Mint Hill",
     "attendance": 675,
@@ -56151,10 +57411,19 @@
     "kids": 116,
     "growth_track": 8,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-19-North Meck",
+    "id": "2026-04-19|North Meck|",
     "service_date": "2026-04-19",
     "campus": "North Meck",
     "attendance": 2909,
@@ -56164,10 +57433,19 @@
     "kids": 239,
     "growth_track": 38,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-19-Silver Spring",
+    "id": "2026-04-19|Silver Spring|",
     "service_date": "2026-04-19",
     "campus": "Silver Spring",
     "attendance": 574,
@@ -56177,10 +57455,19 @@
     "kids": 61,
     "growth_track": 4,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-19-UBC",
+    "id": "2026-04-19|UBC|",
     "service_date": "2026-04-19",
     "campus": "UBC",
     "attendance": 801,
@@ -56190,10 +57477,19 @@
     "kids": 100,
     "growth_track": 10,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-26-BWI",
+    "id": "2026-04-26|BWI|",
     "service_date": "2026-04-26",
     "campus": "BWI",
     "attendance": 3551,
@@ -56203,10 +57499,19 @@
     "kids": 508,
     "growth_track": 61,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-26-Columbia",
+    "id": "2026-04-26|Columbia|",
     "service_date": "2026-04-26",
     "campus": "Columbia",
     "attendance": 1308,
@@ -56216,10 +57521,19 @@
     "kids": 198,
     "growth_track": 23,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-26-Falls Church",
+    "id": "2026-04-26|Falls Church|",
     "service_date": "2026-04-26",
     "campus": "Falls Church",
     "attendance": 597,
@@ -56229,10 +57543,19 @@
     "kids": 58,
     "growth_track": 14,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-26-Flowers",
+    "id": "2026-04-26|Flowers|",
     "service_date": "2026-04-26",
     "campus": "Flowers",
     "attendance": 1016,
@@ -56242,10 +57565,19 @@
     "kids": 131,
     "growth_track": 12,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-26-Mint Hill",
+    "id": "2026-04-26|Mint Hill|",
     "service_date": "2026-04-26",
     "campus": "Mint Hill",
     "attendance": 667,
@@ -56255,10 +57587,19 @@
     "kids": 133,
     "growth_track": 12,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-26-North Meck",
+    "id": "2026-04-26|North Meck|",
     "service_date": "2026-04-26",
     "campus": "North Meck",
     "attendance": 2578,
@@ -56268,10 +57609,19 @@
     "kids": 226,
     "growth_track": 41,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-26-Silver Spring",
+    "id": "2026-04-26|Silver Spring|",
     "service_date": "2026-04-26",
     "campus": "Silver Spring",
     "attendance": 534,
@@ -56281,10 +57631,19 @@
     "kids": 62,
     "growth_track": 8,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
-    "id": "2026-04-26-UBC",
+    "id": "2026-04-26|UBC|",
     "service_date": "2026-04-26",
     "campus": "UBC",
     "attendance": 676,
@@ -56294,7 +57653,16 @@
     "kids": 74,
     "growth_track": 10,
     "baptism": 0,
-    "notes": ""
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "volunteers",
+      "first_time_guests",
+      "salvations",
+      "kids",
+      "growth_track",
+      "baptism"
+    ]
   },
   {
     "id": "2026-05-03|BWI|",
@@ -56302,14 +57670,18 @@
     "campus": "BWI",
     "attendance": 3644,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 14,
+    "salvations": 14,
+    "kids": 521,
+    "growth_track": 105,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56318,14 +57690,18 @@
     "campus": "Columbia",
     "attendance": 1395,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 9,
+    "salvations": 6,
+    "kids": 202,
+    "growth_track": 29,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56334,14 +57710,18 @@
     "campus": "Falls Church",
     "attendance": 530,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 4,
+    "salvations": 2,
+    "kids": 34,
+    "growth_track": 17,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56350,14 +57730,18 @@
     "campus": "Flowers",
     "attendance": 952,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 4,
+    "salvations": 2,
+    "kids": 122,
+    "growth_track": 15,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56366,14 +57750,18 @@
     "campus": "Mint Hill",
     "attendance": 624,
     "volunteers": 0,
-    "first_time_guests": 0,
+    "first_time_guests": 4,
     "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "kids": 120,
+    "growth_track": 9,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56382,14 +57770,18 @@
     "campus": "North Meck",
     "attendance": 2888,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 19,
+    "salvations": 13,
+    "kids": 258,
+    "growth_track": 54,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56398,14 +57790,18 @@
     "campus": "Silver Spring",
     "attendance": 471,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 2,
+    "salvations": 3,
+    "kids": 56,
+    "growth_track": 12,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56414,14 +57810,18 @@
     "campus": "UBC",
     "attendance": 696,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 3,
+    "salvations": 4,
+    "kids": 64,
+    "growth_track": 14,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56430,14 +57830,19 @@
     "campus": "BWI",
     "attendance": 3896,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
-    "baptism": 0,
+    "first_time_guests": 15,
+    "salvations": 10,
+    "kids": 581,
+    "growth_track": 62,
+    "baptism": 54,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
     ]
   },
   {
@@ -56446,14 +57851,19 @@
     "campus": "Columbia",
     "attendance": 1392,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
-    "baptism": 0,
+    "first_time_guests": 3,
+    "salvations": 3,
+    "kids": 231,
+    "growth_track": 15,
+    "baptism": 13,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
     ]
   },
   {
@@ -56464,12 +57874,17 @@
     "volunteers": 0,
     "first_time_guests": 0,
     "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
-    "baptism": 0,
+    "kids": 61,
+    "growth_track": 12,
+    "baptism": 5,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
     ]
   },
   {
@@ -56478,14 +57893,19 @@
     "campus": "Flowers",
     "attendance": 1072,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
-    "baptism": 0,
+    "first_time_guests": 2,
+    "salvations": 1,
+    "kids": 142,
+    "growth_track": 9,
+    "baptism": 17,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
     ]
   },
   {
@@ -56494,14 +57914,19 @@
     "campus": "Mint Hill",
     "attendance": 679,
     "volunteers": 0,
-    "first_time_guests": 0,
+    "first_time_guests": 6,
     "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "kids": 138,
+    "growth_track": 8,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
     ]
   },
   {
@@ -56510,14 +57935,19 @@
     "campus": "North Meck",
     "attendance": 2604,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
-    "baptism": 0,
+    "first_time_guests": 13,
+    "salvations": 7,
+    "kids": 240,
+    "growth_track": 32,
+    "baptism": 23,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
     ]
   },
   {
@@ -56526,14 +57956,19 @@
     "campus": "Silver Spring",
     "attendance": 529,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
-    "baptism": 0,
+    "first_time_guests": 1,
+    "salvations": 1,
+    "kids": 76,
+    "growth_track": 4,
+    "baptism": 3,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
     ]
   },
   {
@@ -56542,14 +57977,19 @@
     "campus": "UBC",
     "attendance": 717,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
-    "baptism": 0,
+    "first_time_guests": 2,
+    "salvations": 1,
+    "kids": 79,
+    "growth_track": 4,
+    "baptism": 7,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
     ]
   },
   {
@@ -56558,14 +57998,18 @@
     "campus": "BWI",
     "attendance": 3549,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 17,
+    "salvations": 16,
+    "kids": 504,
+    "growth_track": 68,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56574,14 +58018,18 @@
     "campus": "Columbia",
     "attendance": 1272,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 11,
+    "salvations": 6,
+    "kids": 166,
+    "growth_track": 16,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56590,14 +58038,18 @@
     "campus": "Falls Church",
     "attendance": 559,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 2,
+    "salvations": 2,
+    "kids": 49,
+    "growth_track": 9,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56606,14 +58058,18 @@
     "campus": "Flowers",
     "attendance": 902,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 6,
+    "salvations": 5,
+    "kids": 154,
+    "growth_track": 14,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56623,13 +58079,17 @@
     "attendance": 615,
     "volunteers": 0,
     "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "salvations": 1,
+    "kids": 113,
+    "growth_track": 8,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56638,14 +58098,18 @@
     "campus": "North Meck",
     "attendance": 2521,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 6,
+    "salvations": 2,
+    "kids": 246,
+    "growth_track": 18,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56654,14 +58118,18 @@
     "campus": "Silver Spring",
     "attendance": 511,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 1,
+    "salvations": 1,
+    "kids": 75,
+    "growth_track": 12,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56670,14 +58138,18 @@
     "campus": "UBC",
     "attendance": 676,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 2,
+    "salvations": 1,
+    "kids": 91,
+    "growth_track": 5,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56686,14 +58158,18 @@
     "campus": "BWI",
     "attendance": 3424,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 21,
+    "salvations": 18,
+    "kids": 505,
+    "growth_track": 70,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56702,14 +58178,18 @@
     "campus": "Columbia",
     "attendance": 1424,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 7,
+    "salvations": 5,
+    "kids": 226,
+    "growth_track": 21,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56718,14 +58198,18 @@
     "campus": "Falls Church",
     "attendance": 505,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 1,
+    "salvations": 1,
+    "kids": 47,
+    "growth_track": 13,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56734,14 +58218,18 @@
     "campus": "Flowers",
     "attendance": 859,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 8,
+    "salvations": 6,
+    "kids": 106,
+    "growth_track": 8,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56750,14 +58238,18 @@
     "campus": "Mint Hill",
     "attendance": 663,
     "volunteers": 0,
-    "first_time_guests": 0,
+    "first_time_guests": 1,
     "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "kids": 129,
+    "growth_track": 3,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56766,14 +58258,18 @@
     "campus": "North Meck",
     "attendance": 2565,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 5,
+    "salvations": 2,
+    "kids": 230,
+    "growth_track": 24,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56782,14 +58278,18 @@
     "campus": "Silver Spring",
     "attendance": 466,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 4,
+    "salvations": 1,
+    "kids": 59,
+    "growth_track": 10,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56798,14 +58298,18 @@
     "campus": "UBC",
     "attendance": 631,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 3,
+    "salvations": 5,
+    "kids": 66,
+    "growth_track": 7,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56814,14 +58318,18 @@
     "campus": "BWI",
     "attendance": 3414,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
+    "first_time_guests": 16,
+    "salvations": 15,
+    "kids": 516,
     "growth_track": 0,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56830,14 +58338,18 @@
     "campus": "Columbia",
     "attendance": 1251,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
+    "first_time_guests": 6,
+    "salvations": 4,
+    "kids": 219,
     "growth_track": 0,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56846,14 +58358,18 @@
     "campus": "Falls Church",
     "attendance": 536,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
+    "first_time_guests": 6,
+    "salvations": 1,
+    "kids": 42,
     "growth_track": 0,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56862,14 +58378,18 @@
     "campus": "Flowers",
     "attendance": 864,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
+    "first_time_guests": 3,
+    "salvations": 4,
+    "kids": 125,
     "growth_track": 0,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56878,14 +58398,18 @@
     "campus": "Mint Hill",
     "attendance": 606,
     "volunteers": 0,
-    "first_time_guests": 0,
+    "first_time_guests": 1,
     "salvations": 0,
-    "kids": 0,
+    "kids": 122,
     "growth_track": 0,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56894,14 +58418,18 @@
     "campus": "North Meck",
     "attendance": 2555,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
+    "first_time_guests": 6,
+    "salvations": 6,
+    "kids": 245,
     "growth_track": 0,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56910,14 +58438,18 @@
     "campus": "Silver Spring",
     "attendance": 573,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
+    "first_time_guests": 1,
+    "salvations": 1,
+    "kids": 69,
     "growth_track": 0,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56926,14 +58458,18 @@
     "campus": "UBC",
     "attendance": 675,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
+    "first_time_guests": 4,
+    "salvations": 3,
+    "kids": 70,
     "growth_track": 0,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56942,14 +58478,18 @@
     "campus": "BWI",
     "attendance": 3411,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 19,
+    "salvations": 16,
+    "kids": 551,
+    "growth_track": 65,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56958,14 +58498,18 @@
     "campus": "Columbia",
     "attendance": 1416,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 9,
+    "salvations": 5,
+    "kids": 206,
+    "growth_track": 12,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56976,12 +58520,16 @@
     "volunteers": 0,
     "first_time_guests": 0,
     "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "kids": 58,
+    "growth_track": 7,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -56990,14 +58538,18 @@
     "campus": "Flowers",
     "attendance": 962,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 3,
+    "salvations": 1,
+    "kids": 124,
+    "growth_track": 11,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57006,14 +58558,18 @@
     "campus": "Mint Hill",
     "attendance": 668,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 4,
+    "salvations": 1,
+    "kids": 127,
+    "growth_track": 13,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57022,14 +58578,18 @@
     "campus": "North Meck",
     "attendance": 2546,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 9,
+    "salvations": 8,
+    "kids": 232,
+    "growth_track": 17,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57038,14 +58598,18 @@
     "campus": "Silver Spring",
     "attendance": 597,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 2,
+    "salvations": 1,
+    "kids": 72,
+    "growth_track": 3,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57054,14 +58618,18 @@
     "campus": "UBC",
     "attendance": 703,
     "volunteers": 0,
-    "first_time_guests": 0,
+    "first_time_guests": 2,
     "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "kids": 76,
+    "growth_track": 3,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57070,14 +58638,19 @@
     "campus": "BWI",
     "attendance": 3609,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
-    "baptism": 0,
+    "first_time_guests": 13,
+    "salvations": 10,
+    "kids": 419,
+    "growth_track": 42,
+    "baptism": 49,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
     ]
   },
   {
@@ -57086,14 +58659,19 @@
     "campus": "Columbia",
     "attendance": 1369,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
-    "baptism": 0,
+    "first_time_guests": 6,
+    "salvations": 2,
+    "kids": 191,
+    "growth_track": 15,
+    "baptism": 26,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
     ]
   },
   {
@@ -57102,14 +58680,19 @@
     "campus": "Falls Church",
     "attendance": 574,
     "volunteers": 0,
-    "first_time_guests": 0,
+    "first_time_guests": 2,
     "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
-    "baptism": 0,
+    "kids": 48,
+    "growth_track": 10,
+    "baptism": 4,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
     ]
   },
   {
@@ -57118,14 +58701,19 @@
     "campus": "Flowers",
     "attendance": 969,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
-    "baptism": 0,
+    "first_time_guests": 5,
+    "salvations": 5,
+    "kids": 132,
+    "growth_track": 13,
+    "baptism": 8,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
     ]
   },
   {
@@ -57134,14 +58722,19 @@
     "campus": "Mint Hill",
     "attendance": 643,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
-    "baptism": 0,
+    "first_time_guests": 1,
+    "salvations": 1,
+    "kids": 115,
+    "growth_track": 9,
+    "baptism": 10,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
     ]
   },
   {
@@ -57150,14 +58743,19 @@
     "campus": "North Meck",
     "attendance": 2705,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
-    "baptism": 0,
+    "first_time_guests": 10,
+    "salvations": 6,
+    "kids": 240,
+    "growth_track": 18,
+    "baptism": 27,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
     ]
   },
   {
@@ -57168,12 +58766,17 @@
     "volunteers": 0,
     "first_time_guests": 0,
     "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
-    "baptism": 0,
+    "kids": 63,
+    "growth_track": 11,
+    "baptism": 7,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
     ]
   },
   {
@@ -57182,14 +58785,19 @@
     "campus": "UBC",
     "attendance": 629,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
-    "baptism": 0,
+    "first_time_guests": 3,
+    "salvations": 5,
+    "kids": 79,
+    "growth_track": 5,
+    "baptism": 11,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
     ]
   },
   {
@@ -57198,14 +58806,18 @@
     "campus": "BWI",
     "attendance": 3006,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 9,
+    "salvations": 9,
+    "kids": 417,
+    "growth_track": 33,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57214,14 +58826,18 @@
     "campus": "Columbia",
     "attendance": 1308,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 5,
+    "salvations": 8,
+    "kids": 198,
+    "growth_track": 16,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57230,14 +58846,18 @@
     "campus": "Falls Church",
     "attendance": 527,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 2,
+    "salvations": 3,
+    "kids": 42,
+    "growth_track": 6,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57246,14 +58866,18 @@
     "campus": "Flowers",
     "attendance": 828,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 3,
+    "salvations": 1,
+    "kids": 95,
+    "growth_track": 7,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57262,14 +58886,18 @@
     "campus": "Mint Hill",
     "attendance": 595,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 1,
+    "salvations": 1,
+    "kids": 108,
+    "growth_track": 5,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57278,14 +58906,18 @@
     "campus": "North Meck",
     "attendance": 2380,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 7,
+    "salvations": 8,
+    "kids": 220,
+    "growth_track": 22,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57296,12 +58928,16 @@
     "volunteers": 0,
     "first_time_guests": 0,
     "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "kids": 48,
+    "growth_track": 7,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57310,14 +58946,18 @@
     "campus": "UBC",
     "attendance": 609,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 7,
+    "salvations": 3,
+    "kids": 79,
+    "growth_track": 5,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57326,14 +58966,18 @@
     "campus": "BWI",
     "attendance": 3027,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 12,
+    "salvations": 11,
+    "kids": 371,
+    "growth_track": 37,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57342,14 +58986,18 @@
     "campus": "Columbia",
     "attendance": 1227,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 8,
+    "salvations": 4,
+    "kids": 157,
+    "growth_track": 12,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57358,14 +59006,18 @@
     "campus": "Falls Church",
     "attendance": 479,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 8,
+    "salvations": 4,
+    "kids": 32,
+    "growth_track": 6,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57374,14 +59026,18 @@
     "campus": "Flowers",
     "attendance": 794,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 3,
+    "salvations": 2,
+    "kids": 102,
+    "growth_track": 16,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57390,14 +59046,18 @@
     "campus": "Mint Hill",
     "attendance": 625,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 6,
+    "salvations": 2,
+    "kids": 100,
+    "growth_track": 7,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57406,14 +59066,18 @@
     "campus": "North Meck",
     "attendance": 2626,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 16,
+    "salvations": 8,
+    "kids": 241,
+    "growth_track": 53,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57422,14 +59086,18 @@
     "campus": "Silver Spring",
     "attendance": 448,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 2,
+    "salvations": 2,
+    "kids": 45,
+    "growth_track": 10,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57438,14 +59106,18 @@
     "campus": "UBC",
     "attendance": 609,
     "volunteers": 0,
-    "first_time_guests": 0,
+    "first_time_guests": 2,
     "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "kids": 75,
+    "growth_track": 9,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57461,7 +59133,11 @@
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57470,14 +59146,18 @@
     "campus": "Columbia",
     "attendance": 2671,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 6,
+    "salvations": 7,
+    "kids": 384,
+    "growth_track": 23,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57488,12 +59168,16 @@
     "volunteers": 0,
     "first_time_guests": 0,
     "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "kids": 27,
+    "growth_track": 5,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57502,14 +59186,18 @@
     "campus": "Flowers",
     "attendance": 732,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 1,
+    "salvations": 1,
+    "kids": 96,
+    "growth_track": 4,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57518,14 +59206,18 @@
     "campus": "Mint Hill",
     "attendance": 602,
     "volunteers": 0,
-    "first_time_guests": 0,
+    "first_time_guests": 3,
     "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "kids": 98,
+    "growth_track": 2,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57534,14 +59226,18 @@
     "campus": "North Meck",
     "attendance": 2398,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 7,
+    "salvations": 7,
+    "kids": 194,
+    "growth_track": 30,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57550,14 +59246,18 @@
     "campus": "Silver Spring",
     "attendance": 357,
     "volunteers": 0,
-    "first_time_guests": 0,
+    "first_time_guests": 2,
     "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "kids": 42,
+    "growth_track": 7,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57566,14 +59266,18 @@
     "campus": "UBC",
     "attendance": 638,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 6,
+    "salvations": 4,
+    "kids": 77,
+    "growth_track": 8,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57582,14 +59286,19 @@
     "campus": "BWI",
     "attendance": 3404,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
-    "baptism": 0,
+    "first_time_guests": 17,
+    "salvations": 7,
+    "kids": 442,
+    "growth_track": 46,
+    "baptism": 59,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
     ]
   },
   {
@@ -57598,14 +59307,19 @@
     "campus": "Columbia",
     "attendance": 1443,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
-    "baptism": 0,
+    "first_time_guests": 7,
+    "salvations": 6,
+    "kids": 192,
+    "growth_track": 12,
+    "baptism": 6,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
     ]
   },
   {
@@ -57614,14 +59328,19 @@
     "campus": "Falls Church",
     "attendance": 408,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
-    "baptism": 0,
+    "first_time_guests": 7,
+    "salvations": 7,
+    "kids": 40,
+    "growth_track": 6,
+    "baptism": 2,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
     ]
   },
   {
@@ -57630,14 +59349,19 @@
     "campus": "Flowers",
     "attendance": 769,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
-    "baptism": 0,
+    "first_time_guests": 3,
+    "salvations": 1,
+    "kids": 74,
+    "growth_track": 9,
+    "baptism": 13,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
     ]
   },
   {
@@ -57646,14 +59370,19 @@
     "campus": "Mint Hill",
     "attendance": 655,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
-    "baptism": 0,
+    "first_time_guests": 9,
+    "salvations": 6,
+    "kids": 124,
+    "growth_track": 4,
+    "baptism": 7,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
     ]
   },
   {
@@ -57662,14 +59391,19 @@
     "campus": "North Meck",
     "attendance": 2510,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
-    "baptism": 0,
+    "first_time_guests": 21,
+    "salvations": 29,
+    "kids": 218,
+    "growth_track": 42,
+    "baptism": 27,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
     ]
   },
   {
@@ -57678,14 +59412,19 @@
     "campus": "Silver Spring",
     "attendance": 479,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
-    "baptism": 0,
+    "first_time_guests": 4,
+    "salvations": 3,
+    "kids": 59,
+    "growth_track": 4,
+    "baptism": 3,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
     ]
   },
   {
@@ -57694,14 +59433,19 @@
     "campus": "UBC",
     "attendance": 671,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
-    "baptism": 0,
+    "first_time_guests": 9,
+    "salvations": 7,
+    "kids": 64,
+    "growth_track": 11,
+    "baptism": 9,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
     ]
   },
   {
@@ -57710,14 +59454,18 @@
     "campus": "BWI",
     "attendance": 3359,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 22,
+    "salvations": 18,
+    "kids": 495,
+    "growth_track": 32,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57726,14 +59474,18 @@
     "campus": "Columbia",
     "attendance": 1318,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 9,
+    "salvations": 10,
+    "kids": 166,
+    "growth_track": 11,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57742,14 +59494,18 @@
     "campus": "Falls Church",
     "attendance": 430,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 2,
+    "salvations": 3,
+    "kids": 33,
+    "growth_track": 3,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57758,14 +59514,18 @@
     "campus": "Flowers",
     "attendance": 842,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 3,
+    "salvations": 1,
+    "kids": 102,
+    "growth_track": 9,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57774,14 +59534,18 @@
     "campus": "Mint Hill",
     "attendance": 640,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 6,
+    "salvations": 1,
+    "kids": 121,
+    "growth_track": 11,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57790,14 +59554,18 @@
     "campus": "North Meck",
     "attendance": 1499,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 9,
+    "salvations": 5,
+    "kids": 136,
+    "growth_track": 28,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57806,14 +59574,18 @@
     "campus": "Silver Spring",
     "attendance": 420,
     "volunteers": 0,
-    "first_time_guests": 0,
+    "first_time_guests": 2,
     "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "kids": 45,
+    "growth_track": 7,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   },
   {
@@ -57822,14 +59594,3250 @@
     "campus": "UBC",
     "attendance": 638,
     "volunteers": 0,
-    "first_time_guests": 0,
-    "salvations": 0,
-    "kids": 0,
-    "growth_track": 0,
+    "first_time_guests": 8,
+    "salvations": 2,
+    "kids": 80,
+    "growth_track": 10,
     "baptism": 0,
     "notes": "Attendance-only update",
     "available_metrics": [
-      "attendance"
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-07-26|BWI|",
+    "service_date": "2026-07-26",
+    "campus": "BWI",
+    "attendance": 3181,
+    "volunteers": 0,
+    "first_time_guests": 32,
+    "salvations": 14,
+    "kids": 459,
+    "growth_track": 48,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-07-26|Columbia|",
+    "service_date": "2026-07-26",
+    "campus": "Columbia",
+    "attendance": 1403,
+    "volunteers": 0,
+    "first_time_guests": 9,
+    "salvations": 10,
+    "kids": 193,
+    "growth_track": 20,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-07-26|Falls Church|",
+    "service_date": "2026-07-26",
+    "campus": "Falls Church",
+    "attendance": 418,
+    "volunteers": 0,
+    "first_time_guests": 5,
+    "salvations": 5,
+    "kids": 22,
+    "growth_track": 3,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-07-26|Flowers|",
+    "service_date": "2026-07-26",
+    "campus": "Flowers",
+    "attendance": 812,
+    "volunteers": 0,
+    "first_time_guests": 3,
+    "salvations": 4,
+    "kids": 98,
+    "growth_track": 13,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-07-26|Mint Hill|",
+    "service_date": "2026-07-26",
+    "campus": "Mint Hill",
+    "attendance": 607,
+    "volunteers": 0,
+    "first_time_guests": 8,
+    "salvations": 2,
+    "kids": 108,
+    "growth_track": 9,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-07-26|North Meck|",
+    "service_date": "2026-07-26",
+    "campus": "North Meck",
+    "attendance": 1379,
+    "volunteers": 0,
+    "first_time_guests": 5,
+    "salvations": 2,
+    "kids": 131,
+    "growth_track": 36,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-07-26|Silver Spring|",
+    "service_date": "2026-07-26",
+    "campus": "Silver Spring",
+    "attendance": 334,
+    "volunteers": 0,
+    "first_time_guests": 2,
+    "salvations": 1,
+    "kids": 41,
+    "growth_track": 12,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-07-26|UBC|",
+    "service_date": "2026-07-26",
+    "campus": "UBC",
+    "attendance": 592,
+    "volunteers": 0,
+    "first_time_guests": 10,
+    "salvations": 1,
+    "kids": 78,
+    "growth_track": 14,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-02|BWI|",
+    "service_date": "2026-08-02",
+    "campus": "BWI",
+    "attendance": 3342,
+    "volunteers": 0,
+    "first_time_guests": 21,
+    "salvations": 19,
+    "kids": 476,
+    "growth_track": 68,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-02|Columbia|",
+    "service_date": "2026-08-02",
+    "campus": "Columbia",
+    "attendance": 1371,
+    "volunteers": 0,
+    "first_time_guests": 11,
+    "salvations": 12,
+    "kids": 194,
+    "growth_track": 38,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-02|Falls Church|",
+    "service_date": "2026-08-02",
+    "campus": "Falls Church",
+    "attendance": 516,
+    "volunteers": 0,
+    "first_time_guests": 8,
+    "salvations": 3,
+    "kids": 34,
+    "growth_track": 16,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-02|Flowers|",
+    "service_date": "2026-08-02",
+    "campus": "Flowers",
+    "attendance": 751,
+    "volunteers": 0,
+    "first_time_guests": 6,
+    "salvations": 4,
+    "kids": 111,
+    "growth_track": 13,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-02|Mint Hill|",
+    "service_date": "2026-08-02",
+    "campus": "Mint Hill",
+    "attendance": 512,
+    "volunteers": 0,
+    "first_time_guests": 2,
+    "salvations": 4,
+    "kids": 116,
+    "growth_track": 13,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-02|North Meck|",
+    "service_date": "2026-08-02",
+    "campus": "North Meck",
+    "attendance": 2776,
+    "volunteers": 0,
+    "first_time_guests": 28,
+    "salvations": 30,
+    "kids": 251,
+    "growth_track": 48,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-02|Silver Spring|",
+    "service_date": "2026-08-02",
+    "campus": "Silver Spring",
+    "attendance": 349,
+    "volunteers": 0,
+    "first_time_guests": 8,
+    "salvations": 4,
+    "kids": 45,
+    "growth_track": 11,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-02|UBC|",
+    "service_date": "2026-08-02",
+    "campus": "UBC",
+    "attendance": 652,
+    "volunteers": 0,
+    "first_time_guests": 13,
+    "salvations": 4,
+    "kids": 69,
+    "growth_track": 17,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-09|BWI|",
+    "service_date": "2026-08-09",
+    "campus": "BWI",
+    "attendance": 3348,
+    "volunteers": 0,
+    "first_time_guests": 21,
+    "salvations": 14,
+    "kids": 489,
+    "growth_track": 66,
+    "baptism": 45,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-08-09|Columbia|",
+    "service_date": "2026-08-09",
+    "campus": "Columbia",
+    "attendance": 1433,
+    "volunteers": 0,
+    "first_time_guests": 8,
+    "salvations": 4,
+    "kids": 181,
+    "growth_track": 37,
+    "baptism": 9,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-08-09|Falls Church|",
+    "service_date": "2026-08-09",
+    "campus": "Falls Church",
+    "attendance": 503,
+    "volunteers": 0,
+    "first_time_guests": 3,
+    "salvations": 3,
+    "kids": 48,
+    "growth_track": 8,
+    "baptism": 1,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-08-09|Flowers|",
+    "service_date": "2026-08-09",
+    "campus": "Flowers",
+    "attendance": 811,
+    "volunteers": 0,
+    "first_time_guests": 3,
+    "salvations": 3,
+    "kids": 94,
+    "growth_track": 16,
+    "baptism": 9,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-08-09|Mint Hill|",
+    "service_date": "2026-08-09",
+    "campus": "Mint Hill",
+    "attendance": 640,
+    "volunteers": 0,
+    "first_time_guests": 1,
+    "salvations": 0,
+    "kids": 105,
+    "growth_track": 8,
+    "baptism": 3,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-08-09|North Meck|",
+    "service_date": "2026-08-09",
+    "campus": "North Meck",
+    "attendance": 2810,
+    "volunteers": 0,
+    "first_time_guests": 8,
+    "salvations": 6,
+    "kids": 248,
+    "growth_track": 36,
+    "baptism": 28,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-08-09|Silver Spring|",
+    "service_date": "2026-08-09",
+    "campus": "Silver Spring",
+    "attendance": 559,
+    "volunteers": 0,
+    "first_time_guests": 5,
+    "salvations": 1,
+    "kids": 77,
+    "growth_track": 11,
+    "baptism": 5,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-08-09|UBC|",
+    "service_date": "2026-08-09",
+    "campus": "UBC",
+    "attendance": 667,
+    "volunteers": 0,
+    "first_time_guests": 11,
+    "salvations": 1,
+    "kids": 72,
+    "growth_track": 14,
+    "baptism": 6,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-08-16|BWI|",
+    "service_date": "2026-08-16",
+    "campus": "BWI",
+    "attendance": 3411,
+    "volunteers": 0,
+    "first_time_guests": 13,
+    "salvations": 9,
+    "kids": 497,
+    "growth_track": 56,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-16|Columbia|",
+    "service_date": "2026-08-16",
+    "campus": "Columbia",
+    "attendance": 1069,
+    "volunteers": 0,
+    "first_time_guests": 4,
+    "salvations": 4,
+    "kids": 139,
+    "growth_track": 25,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-16|Falls Church|",
+    "service_date": "2026-08-16",
+    "campus": "Falls Church",
+    "attendance": 521,
+    "volunteers": 0,
+    "first_time_guests": 10,
+    "salvations": 6,
+    "kids": 29,
+    "growth_track": 12,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-16|Flowers|",
+    "service_date": "2026-08-16",
+    "campus": "Flowers",
+    "attendance": 790,
+    "volunteers": 0,
+    "first_time_guests": 5,
+    "salvations": 5,
+    "kids": 85,
+    "growth_track": 14,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-16|Mint Hill|",
+    "service_date": "2026-08-16",
+    "campus": "Mint Hill",
+    "attendance": 655,
+    "volunteers": 0,
+    "first_time_guests": 1,
+    "salvations": 2,
+    "kids": 101,
+    "growth_track": 6,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-16|North Meck|",
+    "service_date": "2026-08-16",
+    "campus": "North Meck",
+    "attendance": 2628,
+    "volunteers": 0,
+    "first_time_guests": 15,
+    "salvations": 15,
+    "kids": 244,
+    "growth_track": 61,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-16|Silver Spring|",
+    "service_date": "2026-08-16",
+    "campus": "Silver Spring",
+    "attendance": 456,
+    "volunteers": 0,
+    "first_time_guests": 5,
+    "salvations": 1,
+    "kids": 39,
+    "growth_track": 10,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-16|UBC|",
+    "service_date": "2026-08-16",
+    "campus": "UBC",
+    "attendance": 606,
+    "volunteers": 0,
+    "first_time_guests": 5,
+    "salvations": 1,
+    "kids": 57,
+    "growth_track": 8,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-23|BWI|",
+    "service_date": "2026-08-23",
+    "campus": "BWI",
+    "attendance": 3398,
+    "volunteers": 0,
+    "first_time_guests": 19,
+    "salvations": 17,
+    "kids": 499,
+    "growth_track": 51,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-23|Columbia|",
+    "service_date": "2026-08-23",
+    "campus": "Columbia",
+    "attendance": 1383,
+    "volunteers": 0,
+    "first_time_guests": 9,
+    "salvations": 2,
+    "kids": 191,
+    "growth_track": 41,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-23|Falls Church|",
+    "service_date": "2026-08-23",
+    "campus": "Falls Church",
+    "attendance": 535,
+    "volunteers": 0,
+    "first_time_guests": 6,
+    "salvations": 3,
+    "kids": 46,
+    "growth_track": 18,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-23|Flowers|",
+    "service_date": "2026-08-23",
+    "campus": "Flowers",
+    "attendance": 896,
+    "volunteers": 0,
+    "first_time_guests": 8,
+    "salvations": 5,
+    "kids": 117,
+    "growth_track": 16,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-23|Mint Hill|",
+    "service_date": "2026-08-23",
+    "campus": "Mint Hill",
+    "attendance": 629,
+    "volunteers": 0,
+    "first_time_guests": 4,
+    "salvations": 1,
+    "kids": 112,
+    "growth_track": 7,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-23|North Meck|",
+    "service_date": "2026-08-23",
+    "campus": "North Meck",
+    "attendance": 2904,
+    "volunteers": 0,
+    "first_time_guests": 12,
+    "salvations": 6,
+    "kids": 267,
+    "growth_track": 64,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-23|Silver Spring|",
+    "service_date": "2026-08-23",
+    "campus": "Silver Spring",
+    "attendance": 606,
+    "volunteers": 0,
+    "first_time_guests": 2,
+    "salvations": 2,
+    "kids": 75,
+    "growth_track": 13,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-23|UBC|",
+    "service_date": "2026-08-23",
+    "campus": "UBC",
+    "attendance": 664,
+    "volunteers": 0,
+    "first_time_guests": 4,
+    "salvations": 2,
+    "kids": 66,
+    "growth_track": 9,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-30|BWI|",
+    "service_date": "2026-08-30",
+    "campus": "BWI",
+    "attendance": 3495,
+    "volunteers": 0,
+    "first_time_guests": 10,
+    "salvations": 10,
+    "kids": 528,
+    "growth_track": 0,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-30|Columbia|",
+    "service_date": "2026-08-30",
+    "campus": "Columbia",
+    "attendance": 1460,
+    "volunteers": 0,
+    "first_time_guests": 9,
+    "salvations": 8,
+    "kids": 206,
+    "growth_track": 0,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-30|Falls Church|",
+    "service_date": "2026-08-30",
+    "campus": "Falls Church",
+    "attendance": 517,
+    "volunteers": 0,
+    "first_time_guests": 2,
+    "salvations": 5,
+    "kids": 52,
+    "growth_track": 0,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-30|Flowers|",
+    "service_date": "2026-08-30",
+    "campus": "Flowers",
+    "attendance": 904,
+    "volunteers": 0,
+    "first_time_guests": 5,
+    "salvations": 7,
+    "kids": 121,
+    "growth_track": 0,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-30|Mint Hill|",
+    "service_date": "2026-08-30",
+    "campus": "Mint Hill",
+    "attendance": 648,
+    "volunteers": 0,
+    "first_time_guests": 3,
+    "salvations": 3,
+    "kids": 120,
+    "growth_track": 0,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-30|North Meck|",
+    "service_date": "2026-08-30",
+    "campus": "North Meck",
+    "attendance": 2673,
+    "volunteers": 0,
+    "first_time_guests": 23,
+    "salvations": 11,
+    "kids": 235,
+    "growth_track": 0,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-30|Silver Spring|",
+    "service_date": "2026-08-30",
+    "campus": "Silver Spring",
+    "attendance": 530,
+    "volunteers": 0,
+    "first_time_guests": 3,
+    "salvations": 2,
+    "kids": 67,
+    "growth_track": 0,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-08-30|UBC|",
+    "service_date": "2026-08-30",
+    "campus": "UBC",
+    "attendance": 651,
+    "volunteers": 0,
+    "first_time_guests": 3,
+    "salvations": 1,
+    "kids": 79,
+    "growth_track": 0,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-09-06|BWI|",
+    "service_date": "2026-09-06",
+    "campus": "BWI",
+    "attendance": 3342,
+    "volunteers": 0,
+    "first_time_guests": 17,
+    "salvations": 15,
+    "kids": 520,
+    "growth_track": 62,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-09-06|Columbia|",
+    "service_date": "2026-09-06",
+    "campus": "Columbia",
+    "attendance": 1355,
+    "volunteers": 0,
+    "first_time_guests": 11,
+    "salvations": 11,
+    "kids": 201,
+    "growth_track": 23,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-09-06|Falls Church|",
+    "service_date": "2026-09-06",
+    "campus": "Falls Church",
+    "attendance": 456,
+    "volunteers": 0,
+    "first_time_guests": 3,
+    "salvations": 0,
+    "kids": 39,
+    "growth_track": 7,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-09-06|Flowers|",
+    "service_date": "2026-09-06",
+    "campus": "Flowers",
+    "attendance": 740,
+    "volunteers": 0,
+    "first_time_guests": 5,
+    "salvations": 2,
+    "kids": 99,
+    "growth_track": 19,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-09-06|Mint Hill|",
+    "service_date": "2026-09-06",
+    "campus": "Mint Hill",
+    "attendance": 682,
+    "volunteers": 0,
+    "first_time_guests": 2,
+    "salvations": 0,
+    "kids": 129,
+    "growth_track": 10,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-09-06|North Meck|",
+    "service_date": "2026-09-06",
+    "campus": "North Meck",
+    "attendance": 2605,
+    "volunteers": 0,
+    "first_time_guests": 15,
+    "salvations": 7,
+    "kids": 256,
+    "growth_track": 39,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-09-06|Silver Spring|",
+    "service_date": "2026-09-06",
+    "campus": "Silver Spring",
+    "attendance": 468,
+    "volunteers": 0,
+    "first_time_guests": 3,
+    "salvations": 2,
+    "kids": 68,
+    "growth_track": 12,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-09-06|UBC|",
+    "service_date": "2026-09-06",
+    "campus": "UBC",
+    "attendance": 676,
+    "volunteers": 0,
+    "first_time_guests": 11,
+    "salvations": 4,
+    "kids": 69,
+    "growth_track": 14,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-09-13|BWI|",
+    "service_date": "2026-09-13",
+    "campus": "BWI",
+    "attendance": 4618,
+    "volunteers": 0,
+    "first_time_guests": 101,
+    "salvations": 55,
+    "kids": 621,
+    "growth_track": 62,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-09-13|Columbia|",
+    "service_date": "2026-09-13",
+    "campus": "Columbia",
+    "attendance": 1878,
+    "volunteers": 0,
+    "first_time_guests": 45,
+    "salvations": 25,
+    "kids": 235,
+    "growth_track": 36,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-09-13|Falls Church|",
+    "service_date": "2026-09-13",
+    "campus": "Falls Church",
+    "attendance": 711,
+    "volunteers": 0,
+    "first_time_guests": 11,
+    "salvations": 13,
+    "kids": 78,
+    "growth_track": 15,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-09-13|Flowers|",
+    "service_date": "2026-09-13",
+    "campus": "Flowers",
+    "attendance": 1053,
+    "volunteers": 0,
+    "first_time_guests": 7,
+    "salvations": 5,
+    "kids": 138,
+    "growth_track": 28,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-09-13|Mint Hill|",
+    "service_date": "2026-09-13",
+    "campus": "Mint Hill",
+    "attendance": 804,
+    "volunteers": 0,
+    "first_time_guests": 16,
+    "salvations": 9,
+    "kids": 140,
+    "growth_track": 19,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-09-13|North Meck|",
+    "service_date": "2026-09-13",
+    "campus": "North Meck",
+    "attendance": 3246,
+    "volunteers": 0,
+    "first_time_guests": 45,
+    "salvations": 18,
+    "kids": 308,
+    "growth_track": 73,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-09-13|Silver Spring|",
+    "service_date": "2026-09-13",
+    "campus": "Silver Spring",
+    "attendance": 762,
+    "volunteers": 0,
+    "first_time_guests": 16,
+    "salvations": 9,
+    "kids": 94,
+    "growth_track": 17,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-09-13|UBC|",
+    "service_date": "2026-09-13",
+    "campus": "UBC",
+    "attendance": 884,
+    "volunteers": 0,
+    "first_time_guests": 24,
+    "salvations": 15,
+    "kids": 93,
+    "growth_track": 28,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-09-20|BWI|",
+    "service_date": "2026-09-20",
+    "campus": "BWI",
+    "attendance": 3633,
+    "volunteers": 0,
+    "first_time_guests": 27,
+    "salvations": 23,
+    "kids": 506,
+    "growth_track": 67,
+    "baptism": 87,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-09-20|Columbia|",
+    "service_date": "2026-09-20",
+    "campus": "Columbia",
+    "attendance": 1467,
+    "volunteers": 0,
+    "first_time_guests": 9,
+    "salvations": 10,
+    "kids": 226,
+    "growth_track": 26,
+    "baptism": 33,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-09-20|Falls Church|",
+    "service_date": "2026-09-20",
+    "campus": "Falls Church",
+    "attendance": 480,
+    "volunteers": 0,
+    "first_time_guests": 2,
+    "salvations": 1,
+    "kids": 36,
+    "growth_track": 11,
+    "baptism": 9,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-09-20|Flowers|",
+    "service_date": "2026-09-20",
+    "campus": "Flowers",
+    "attendance": 849,
+    "volunteers": 0,
+    "first_time_guests": 7,
+    "salvations": 2,
+    "kids": 105,
+    "growth_track": 15,
+    "baptism": 19,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-09-20|Mint Hill|",
+    "service_date": "2026-09-20",
+    "campus": "Mint Hill",
+    "attendance": 704,
+    "volunteers": 0,
+    "first_time_guests": 3,
+    "salvations": 2,
+    "kids": 116,
+    "growth_track": 16,
+    "baptism": 9,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-09-20|North Meck|",
+    "service_date": "2026-09-20",
+    "campus": "North Meck",
+    "attendance": 2934,
+    "volunteers": 0,
+    "first_time_guests": 11,
+    "salvations": 14,
+    "kids": 308,
+    "growth_track": 63,
+    "baptism": 31,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-09-20|Silver Spring|",
+    "service_date": "2026-09-20",
+    "campus": "Silver Spring",
+    "attendance": 554,
+    "volunteers": 0,
+    "first_time_guests": 8,
+    "salvations": 3,
+    "kids": 74,
+    "growth_track": 8,
+    "baptism": 12,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-09-20|UBC|",
+    "service_date": "2026-09-20",
+    "campus": "UBC",
+    "attendance": 625,
+    "volunteers": 0,
+    "first_time_guests": 4,
+    "salvations": 3,
+    "kids": 68,
+    "growth_track": 10,
+    "baptism": 12,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-09-27|BWI|",
+    "service_date": "2026-09-27",
+    "campus": "BWI",
+    "attendance": 3787,
+    "volunteers": 0,
+    "first_time_guests": 19,
+    "salvations": 14,
+    "kids": 495,
+    "growth_track": 77,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-09-27|Columbia|",
+    "service_date": "2026-09-27",
+    "campus": "Columbia",
+    "attendance": 1358,
+    "volunteers": 0,
+    "first_time_guests": 7,
+    "salvations": 2,
+    "kids": 188,
+    "growth_track": 22,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-09-27|Falls Church|",
+    "service_date": "2026-09-27",
+    "campus": "Falls Church",
+    "attendance": 555,
+    "volunteers": 0,
+    "first_time_guests": 3,
+    "salvations": 1,
+    "kids": 61,
+    "growth_track": 12,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-09-27|Flowers|",
+    "service_date": "2026-09-27",
+    "campus": "Flowers",
+    "attendance": 859,
+    "volunteers": 0,
+    "first_time_guests": 1,
+    "salvations": 1,
+    "kids": 111,
+    "growth_track": 17,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-09-27|Mint Hill|",
+    "service_date": "2026-09-27",
+    "campus": "Mint Hill",
+    "attendance": 685,
+    "volunteers": 0,
+    "first_time_guests": 6,
+    "salvations": 0,
+    "kids": 137,
+    "growth_track": 14,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-09-27|North Meck|",
+    "service_date": "2026-09-27",
+    "campus": "North Meck",
+    "attendance": 2994,
+    "volunteers": 0,
+    "first_time_guests": 43,
+    "salvations": 33,
+    "kids": 278,
+    "growth_track": 57,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-09-27|Silver Spring|",
+    "service_date": "2026-09-27",
+    "campus": "Silver Spring",
+    "attendance": 554,
+    "volunteers": 0,
+    "first_time_guests": 10,
+    "salvations": 4,
+    "kids": 71,
+    "growth_track": 3,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-09-27|UBC|",
+    "service_date": "2026-09-27",
+    "campus": "UBC",
+    "attendance": 627,
+    "volunteers": 0,
+    "first_time_guests": 4,
+    "salvations": 1,
+    "kids": 62,
+    "growth_track": 20,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-10-04|BWI|",
+    "service_date": "2026-10-04",
+    "campus": "BWI",
+    "attendance": 3389,
+    "volunteers": 0,
+    "first_time_guests": 10,
+    "salvations": 10,
+    "kids": 500,
+    "growth_track": 61,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-10-04|Columbia|",
+    "service_date": "2026-10-04",
+    "campus": "Columbia",
+    "attendance": 1319,
+    "volunteers": 0,
+    "first_time_guests": 2,
+    "salvations": 2,
+    "kids": 198,
+    "growth_track": 24,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-10-04|Falls Church|",
+    "service_date": "2026-10-04",
+    "campus": "Falls Church",
+    "attendance": 462,
+    "volunteers": 0,
+    "first_time_guests": 7,
+    "salvations": 2,
+    "kids": 48,
+    "growth_track": 16,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-10-04|Flowers|",
+    "service_date": "2026-10-04",
+    "campus": "Flowers",
+    "attendance": 797,
+    "volunteers": 0,
+    "first_time_guests": 3,
+    "salvations": 2,
+    "kids": 116,
+    "growth_track": 19,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-10-04|Mint Hill|",
+    "service_date": "2026-10-04",
+    "campus": "Mint Hill",
+    "attendance": 575,
+    "volunteers": 0,
+    "first_time_guests": 4,
+    "salvations": 4,
+    "kids": 99,
+    "growth_track": 13,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-10-04|North Meck|",
+    "service_date": "2026-10-04",
+    "campus": "North Meck",
+    "attendance": 3600,
+    "volunteers": 0,
+    "first_time_guests": 16,
+    "salvations": 21,
+    "kids": 369,
+    "growth_track": 117,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-10-04|Silver Spring|",
+    "service_date": "2026-10-04",
+    "campus": "Silver Spring",
+    "attendance": 489,
+    "volunteers": 0,
+    "first_time_guests": 2,
+    "salvations": 3,
+    "kids": 67,
+    "growth_track": 11,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-10-04|UBC|",
+    "service_date": "2026-10-04",
+    "campus": "UBC",
+    "attendance": 570,
+    "volunteers": 0,
+    "first_time_guests": 3,
+    "salvations": 2,
+    "kids": 54,
+    "growth_track": 10,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-10-11|BWI|",
+    "service_date": "2026-10-11",
+    "campus": "BWI",
+    "attendance": 2714,
+    "volunteers": 0,
+    "first_time_guests": 24,
+    "salvations": 13,
+    "kids": 387,
+    "growth_track": 54,
+    "baptism": 40,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-10-11|Columbia|",
+    "service_date": "2026-10-11",
+    "campus": "Columbia",
+    "attendance": 1140,
+    "volunteers": 0,
+    "first_time_guests": 4,
+    "salvations": 3,
+    "kids": 128,
+    "growth_track": 14,
+    "baptism": 15,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-10-11|Falls Church|",
+    "service_date": "2026-10-11",
+    "campus": "Falls Church",
+    "attendance": 428,
+    "volunteers": 0,
+    "first_time_guests": 1,
+    "salvations": 0,
+    "kids": 39,
+    "growth_track": 6,
+    "baptism": 4,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-10-11|Flowers|",
+    "service_date": "2026-10-11",
+    "campus": "Flowers",
+    "attendance": 680,
+    "volunteers": 0,
+    "first_time_guests": 4,
+    "salvations": 4,
+    "kids": 92,
+    "growth_track": 9,
+    "baptism": 7,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-10-11|Mint Hill|",
+    "service_date": "2026-10-11",
+    "campus": "Mint Hill",
+    "attendance": 554,
+    "volunteers": 0,
+    "first_time_guests": 1,
+    "salvations": 1,
+    "kids": 98,
+    "growth_track": 10,
+    "baptism": 4,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-10-11|North Meck|",
+    "service_date": "2026-10-11",
+    "campus": "North Meck",
+    "attendance": 2907,
+    "volunteers": 0,
+    "first_time_guests": 21,
+    "salvations": 15,
+    "kids": 289,
+    "growth_track": 75,
+    "baptism": 33,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-10-11|Silver Spring|",
+    "service_date": "2026-10-11",
+    "campus": "Silver Spring",
+    "attendance": 434,
+    "volunteers": 0,
+    "first_time_guests": 2,
+    "salvations": 1,
+    "kids": 56,
+    "growth_track": 12,
+    "baptism": 5,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-10-11|UBC|",
+    "service_date": "2026-10-11",
+    "campus": "UBC",
+    "attendance": 517,
+    "volunteers": 0,
+    "first_time_guests": 8,
+    "salvations": 4,
+    "kids": 47,
+    "growth_track": 8,
+    "baptism": 3,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-10-18|BWI|",
+    "service_date": "2026-10-18",
+    "campus": "BWI",
+    "attendance": 3233,
+    "volunteers": 0,
+    "first_time_guests": 25,
+    "salvations": 19,
+    "kids": 505,
+    "growth_track": 45,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-10-18|Columbia|",
+    "service_date": "2026-10-18",
+    "campus": "Columbia",
+    "attendance": 1327,
+    "volunteers": 0,
+    "first_time_guests": 11,
+    "salvations": 10,
+    "kids": 182,
+    "growth_track": 13,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-10-18|Falls Church|",
+    "service_date": "2026-10-18",
+    "campus": "Falls Church",
+    "attendance": 465,
+    "volunteers": 0,
+    "first_time_guests": 2,
+    "salvations": 5,
+    "kids": 32,
+    "growth_track": 6,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-10-18|Flowers|",
+    "service_date": "2026-10-18",
+    "campus": "Flowers",
+    "attendance": 794,
+    "volunteers": 0,
+    "first_time_guests": 3,
+    "salvations": 3,
+    "kids": 107,
+    "growth_track": 16,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-10-18|Mint Hill|",
+    "service_date": "2026-10-18",
+    "campus": "Mint Hill",
+    "attendance": 588,
+    "volunteers": 0,
+    "first_time_guests": 2,
+    "salvations": 1,
+    "kids": 102,
+    "growth_track": 12,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-10-18|North Meck|",
+    "service_date": "2026-10-18",
+    "campus": "North Meck",
+    "attendance": 2712,
+    "volunteers": 0,
+    "first_time_guests": 18,
+    "salvations": 22,
+    "kids": 265,
+    "growth_track": 84,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-10-18|Silver Spring|",
+    "service_date": "2026-10-18",
+    "campus": "Silver Spring",
+    "attendance": 556,
+    "volunteers": 0,
+    "first_time_guests": 5,
+    "salvations": 5,
+    "kids": 85,
+    "growth_track": 16,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-10-18|UBC|",
+    "service_date": "2026-10-18",
+    "campus": "UBC",
+    "attendance": 569,
+    "volunteers": 0,
+    "first_time_guests": 6,
+    "salvations": 4,
+    "kids": 47,
+    "growth_track": 9,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-10-25|BWI|",
+    "service_date": "2026-10-25",
+    "campus": "BWI",
+    "attendance": 3109,
+    "volunteers": 0,
+    "first_time_guests": 23,
+    "salvations": 24,
+    "kids": 435,
+    "growth_track": 51,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-10-25|Columbia|",
+    "service_date": "2026-10-25",
+    "campus": "Columbia",
+    "attendance": 1322,
+    "volunteers": 0,
+    "first_time_guests": 7,
+    "salvations": 10,
+    "kids": 215,
+    "growth_track": 10,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-10-25|Falls Church|",
+    "service_date": "2026-10-25",
+    "campus": "Falls Church",
+    "attendance": 512,
+    "volunteers": 0,
+    "first_time_guests": 8,
+    "salvations": 2,
+    "kids": 55,
+    "growth_track": 6,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-10-25|Flowers|",
+    "service_date": "2026-10-25",
+    "campus": "Flowers",
+    "attendance": 786,
+    "volunteers": 0,
+    "first_time_guests": 4,
+    "salvations": 4,
+    "kids": 99,
+    "growth_track": 15,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-10-25|Mint Hill|",
+    "service_date": "2026-10-25",
+    "campus": "Mint Hill",
+    "attendance": 649,
+    "volunteers": 0,
+    "first_time_guests": 4,
+    "salvations": 0,
+    "kids": 116,
+    "growth_track": 9,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-10-25|North Meck|",
+    "service_date": "2026-10-25",
+    "campus": "North Meck",
+    "attendance": 2594,
+    "volunteers": 0,
+    "first_time_guests": 10,
+    "salvations": 7,
+    "kids": 270,
+    "growth_track": 85,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-10-25|Silver Spring|",
+    "service_date": "2026-10-25",
+    "campus": "Silver Spring",
+    "attendance": 431,
+    "volunteers": 0,
+    "first_time_guests": 3,
+    "salvations": 1,
+    "kids": 62,
+    "growth_track": 13,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-10-25|UBC|",
+    "service_date": "2026-10-25",
+    "campus": "UBC",
+    "attendance": 575,
+    "volunteers": 0,
+    "first_time_guests": 4,
+    "salvations": 2,
+    "kids": 71,
+    "growth_track": 6,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-01|BWI|",
+    "service_date": "2026-11-01",
+    "campus": "BWI",
+    "attendance": 3200,
+    "volunteers": 0,
+    "first_time_guests": 26,
+    "salvations": 19,
+    "kids": 488,
+    "growth_track": 31,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-01|Columbia|",
+    "service_date": "2026-11-01",
+    "campus": "Columbia",
+    "attendance": 1387,
+    "volunteers": 0,
+    "first_time_guests": 7,
+    "salvations": 3,
+    "kids": 199,
+    "growth_track": 16,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-01|Falls Church|",
+    "service_date": "2026-11-01",
+    "campus": "Falls Church",
+    "attendance": 480,
+    "volunteers": 0,
+    "first_time_guests": 1,
+    "salvations": 0,
+    "kids": 40,
+    "growth_track": 1,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-01|Flowers|",
+    "service_date": "2026-11-01",
+    "campus": "Flowers",
+    "attendance": 824,
+    "volunteers": 0,
+    "first_time_guests": 2,
+    "salvations": 4,
+    "kids": 104,
+    "growth_track": 9,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-01|Mint Hill|",
+    "service_date": "2026-11-01",
+    "campus": "Mint Hill",
+    "attendance": 611,
+    "volunteers": 0,
+    "first_time_guests": 3,
+    "salvations": 1,
+    "kids": 111,
+    "growth_track": 6,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-01|North Meck|",
+    "service_date": "2026-11-01",
+    "campus": "North Meck",
+    "attendance": 2554,
+    "volunteers": 0,
+    "first_time_guests": 17,
+    "salvations": 9,
+    "kids": 290,
+    "growth_track": 32,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-01|Silver Spring|",
+    "service_date": "2026-11-01",
+    "campus": "Silver Spring",
+    "attendance": 530,
+    "volunteers": 0,
+    "first_time_guests": 5,
+    "salvations": 3,
+    "kids": 69,
+    "growth_track": 5,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-01|UBC|",
+    "service_date": "2026-11-01",
+    "campus": "UBC",
+    "attendance": 630,
+    "volunteers": 0,
+    "first_time_guests": 8,
+    "salvations": 4,
+    "kids": 60,
+    "growth_track": 5,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-08|BWI|",
+    "service_date": "2026-11-08",
+    "campus": "BWI",
+    "attendance": 3525,
+    "volunteers": 0,
+    "first_time_guests": 29,
+    "salvations": 22,
+    "kids": 518,
+    "growth_track": 37,
+    "baptism": 37,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-11-08|Columbia|",
+    "service_date": "2026-11-08",
+    "campus": "Columbia",
+    "attendance": 1549,
+    "volunteers": 0,
+    "first_time_guests": 7,
+    "salvations": 5,
+    "kids": 228,
+    "growth_track": 13,
+    "baptism": 10,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-11-08|Falls Church|",
+    "service_date": "2026-11-08",
+    "campus": "Falls Church",
+    "attendance": 629,
+    "volunteers": 0,
+    "first_time_guests": 4,
+    "salvations": 5,
+    "kids": 57,
+    "growth_track": 12,
+    "baptism": 5,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-11-08|Flowers|",
+    "service_date": "2026-11-08",
+    "campus": "Flowers",
+    "attendance": 971,
+    "volunteers": 0,
+    "first_time_guests": 3,
+    "salvations": 2,
+    "kids": 126,
+    "growth_track": 5,
+    "baptism": 9,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-11-08|Mint Hill|",
+    "service_date": "2026-11-08",
+    "campus": "Mint Hill",
+    "attendance": 647,
+    "volunteers": 0,
+    "first_time_guests": 1,
+    "salvations": 0,
+    "kids": 116,
+    "growth_track": 8,
+    "baptism": 3,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-11-08|North Meck|",
+    "service_date": "2026-11-08",
+    "campus": "North Meck",
+    "attendance": 2759,
+    "volunteers": 0,
+    "first_time_guests": 24,
+    "salvations": 14,
+    "kids": 277,
+    "growth_track": 37,
+    "baptism": 13,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-11-08|Silver Spring|",
+    "service_date": "2026-11-08",
+    "campus": "Silver Spring",
+    "attendance": 555,
+    "volunteers": 0,
+    "first_time_guests": 6,
+    "salvations": 6,
+    "kids": 71,
+    "growth_track": 7,
+    "baptism": 3,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-11-08|UBC|",
+    "service_date": "2026-11-08",
+    "campus": "UBC",
+    "attendance": 673,
+    "volunteers": 0,
+    "first_time_guests": 3,
+    "salvations": 4,
+    "kids": 72,
+    "growth_track": 11,
+    "baptism": 3,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids",
+      "baptism"
+    ]
+  },
+  {
+    "id": "2026-11-15|BWI|",
+    "service_date": "2026-11-15",
+    "campus": "BWI",
+    "attendance": 3665,
+    "volunteers": 0,
+    "first_time_guests": 35,
+    "salvations": 20,
+    "kids": 559,
+    "growth_track": 38,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-15|Columbia|",
+    "service_date": "2026-11-15",
+    "campus": "Columbia",
+    "attendance": 1628,
+    "volunteers": 0,
+    "first_time_guests": 3,
+    "salvations": 4,
+    "kids": 253,
+    "growth_track": 12,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-15|Falls Church|",
+    "service_date": "2026-11-15",
+    "campus": "Falls Church",
+    "attendance": 584,
+    "volunteers": 0,
+    "first_time_guests": 2,
+    "salvations": 3,
+    "kids": 51,
+    "growth_track": 6,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-15|Flowers|",
+    "service_date": "2026-11-15",
+    "campus": "Flowers",
+    "attendance": 984,
+    "volunteers": 0,
+    "first_time_guests": 7,
+    "salvations": 3,
+    "kids": 145,
+    "growth_track": 8,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-15|Mint Hill|",
+    "service_date": "2026-11-15",
+    "campus": "Mint Hill",
+    "attendance": 745,
+    "volunteers": 0,
+    "first_time_guests": 3,
+    "salvations": 1,
+    "kids": 129,
+    "growth_track": 4,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-15|North Meck|",
+    "service_date": "2026-11-15",
+    "campus": "North Meck",
+    "attendance": 2699,
+    "volunteers": 0,
+    "first_time_guests": 14,
+    "salvations": 5,
+    "kids": 269,
+    "growth_track": 17,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-15|Silver Spring|",
+    "service_date": "2026-11-15",
+    "campus": "Silver Spring",
+    "attendance": 640,
+    "volunteers": 0,
+    "first_time_guests": 10,
+    "salvations": 7,
+    "kids": 98,
+    "growth_track": 9,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-15|UBC|",
+    "service_date": "2026-11-15",
+    "campus": "UBC",
+    "attendance": 743,
+    "volunteers": 0,
+    "first_time_guests": 9,
+    "salvations": 3,
+    "kids": 76,
+    "growth_track": 13,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-22|BWI|",
+    "service_date": "2026-11-22",
+    "campus": "BWI",
+    "attendance": 3464,
+    "volunteers": 0,
+    "first_time_guests": 10,
+    "salvations": 6,
+    "kids": 478,
+    "growth_track": 41,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-22|Columbia|",
+    "service_date": "2026-11-22",
+    "campus": "Columbia",
+    "attendance": 1304,
+    "volunteers": 0,
+    "first_time_guests": 2,
+    "salvations": 0,
+    "kids": 180,
+    "growth_track": 15,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-22|Falls Church|",
+    "service_date": "2026-11-22",
+    "campus": "Falls Church",
+    "attendance": 484,
+    "volunteers": 0,
+    "first_time_guests": 3,
+    "salvations": 2,
+    "kids": 31,
+    "growth_track": 6,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-22|Flowers|",
+    "service_date": "2026-11-22",
+    "campus": "Flowers",
+    "attendance": 943,
+    "volunteers": 0,
+    "first_time_guests": 4,
+    "salvations": 1,
+    "kids": 116,
+    "growth_track": 8,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-22|Mint Hill|",
+    "service_date": "2026-11-22",
+    "campus": "Mint Hill",
+    "attendance": 584,
+    "volunteers": 0,
+    "first_time_guests": 1,
+    "salvations": 1,
+    "kids": 111,
+    "growth_track": 9,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-22|North Meck|",
+    "service_date": "2026-11-22",
+    "campus": "North Meck",
+    "attendance": 2250,
+    "volunteers": 0,
+    "first_time_guests": 7,
+    "salvations": 4,
+    "kids": 205,
+    "growth_track": 31,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-22|Silver Spring|",
+    "service_date": "2026-11-22",
+    "campus": "Silver Spring",
+    "attendance": 594,
+    "volunteers": 0,
+    "first_time_guests": 1,
+    "salvations": 0,
+    "kids": 66,
+    "growth_track": 12,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-22|UBC|",
+    "service_date": "2026-11-22",
+    "campus": "UBC",
+    "attendance": 702,
+    "volunteers": 0,
+    "first_time_guests": 3,
+    "salvations": 4,
+    "kids": 65,
+    "growth_track": 11,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-29|BWI|",
+    "service_date": "2026-11-29",
+    "campus": "BWI",
+    "attendance": 3267,
+    "volunteers": 0,
+    "first_time_guests": 11,
+    "salvations": 6,
+    "kids": 492,
+    "growth_track": 0,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-29|Columbia|",
+    "service_date": "2026-11-29",
+    "campus": "Columbia",
+    "attendance": 1519,
+    "volunteers": 0,
+    "first_time_guests": 7,
+    "salvations": 5,
+    "kids": 176,
+    "growth_track": 0,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-29|Falls Church|",
+    "service_date": "2026-11-29",
+    "campus": "Falls Church",
+    "attendance": 474,
+    "volunteers": 0,
+    "first_time_guests": 1,
+    "salvations": 4,
+    "kids": 45,
+    "growth_track": 0,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-29|Flowers|",
+    "service_date": "2026-11-29",
+    "campus": "Flowers",
+    "attendance": 881,
+    "volunteers": 0,
+    "first_time_guests": 3,
+    "salvations": 1,
+    "kids": 130,
+    "growth_track": 0,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-29|Mint Hill|",
+    "service_date": "2026-11-29",
+    "campus": "Mint Hill",
+    "attendance": 633,
+    "volunteers": 0,
+    "first_time_guests": 2,
+    "salvations": 0,
+    "kids": 81,
+    "growth_track": 0,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-29|North Meck|",
+    "service_date": "2026-11-29",
+    "campus": "North Meck",
+    "attendance": 2054,
+    "volunteers": 0,
+    "first_time_guests": 7,
+    "salvations": 5,
+    "kids": 190,
+    "growth_track": 0,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-29|Silver Spring|",
+    "service_date": "2026-11-29",
+    "campus": "Silver Spring",
+    "attendance": 517,
+    "volunteers": 0,
+    "first_time_guests": 3,
+    "salvations": 3,
+    "kids": 63,
+    "growth_track": 0,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-11-29|UBC|",
+    "service_date": "2026-11-29",
+    "campus": "UBC",
+    "attendance": 703,
+    "volunteers": 0,
+    "first_time_guests": 2,
+    "salvations": 2,
+    "kids": 59,
+    "growth_track": 0,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-12-06|BWI|",
+    "service_date": "2026-12-06",
+    "campus": "BWI",
+    "attendance": 3226,
+    "volunteers": 0,
+    "first_time_guests": 15,
+    "salvations": 14,
+    "kids": 466,
+    "growth_track": 71,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-12-06|Columbia|",
+    "service_date": "2026-12-06",
+    "campus": "Columbia",
+    "attendance": 1298,
+    "volunteers": 0,
+    "first_time_guests": 3,
+    "salvations": 1,
+    "kids": 176,
+    "growth_track": 22,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-12-06|Falls Church|",
+    "service_date": "2026-12-06",
+    "campus": "Falls Church",
+    "attendance": 483,
+    "volunteers": 0,
+    "first_time_guests": 1,
+    "salvations": 0,
+    "kids": 46,
+    "growth_track": 1,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-12-06|Flowers|",
+    "service_date": "2026-12-06",
+    "campus": "Flowers",
+    "attendance": 773,
+    "volunteers": 0,
+    "first_time_guests": 3,
+    "salvations": 1,
+    "kids": 115,
+    "growth_track": 9,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-12-06|Mint Hill|",
+    "service_date": "2026-12-06",
+    "campus": "Mint Hill",
+    "attendance": 509,
+    "volunteers": 0,
+    "first_time_guests": 1,
+    "salvations": 1,
+    "kids": 85,
+    "growth_track": 9,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-12-06|North Meck|",
+    "service_date": "2026-12-06",
+    "campus": "North Meck",
+    "attendance": 2409,
+    "volunteers": 0,
+    "first_time_guests": 12,
+    "salvations": 9,
+    "kids": 202,
+    "growth_track": 44,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-12-06|Silver Spring|",
+    "service_date": "2026-12-06",
+    "campus": "Silver Spring",
+    "attendance": 528,
+    "volunteers": 0,
+    "first_time_guests": 6,
+    "salvations": 6,
+    "kids": 83,
+    "growth_track": 3,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
+    ]
+  },
+  {
+    "id": "2026-12-06|UBC|",
+    "service_date": "2026-12-06",
+    "campus": "UBC",
+    "attendance": 656,
+    "volunteers": 0,
+    "first_time_guests": 6,
+    "salvations": 3,
+    "kids": 68,
+    "growth_track": 13,
+    "baptism": 0,
+    "notes": "",
+    "available_metrics": [
+      "attendance",
+      "first_time_guests",
+      "salvations",
+      "growth_track",
+      "kids"
     ]
   }
 ]

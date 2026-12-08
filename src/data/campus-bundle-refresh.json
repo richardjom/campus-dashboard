@@ -1,0 +1,2253 @@
+{
+  "revisions": [
+    {
+      "id": "2026-12-08T14:32:52.636Z",
+      "corrections": [
+        {
+          "key": "2026-05-03|BWI|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 14
+        },
+        {
+          "key": "2026-05-03|BWI|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 14
+        },
+        {
+          "key": "2026-05-03|BWI|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 105
+        },
+        {
+          "key": "2026-05-03|BWI|",
+          "field": "kids",
+          "previous": 0,
+          "value": 521
+        },
+        {
+          "key": "2026-05-03|Columbia|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 9
+        },
+        {
+          "key": "2026-05-03|Columbia|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 6
+        },
+        {
+          "key": "2026-05-03|Columbia|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 29
+        },
+        {
+          "key": "2026-05-03|Columbia|",
+          "field": "kids",
+          "previous": 0,
+          "value": 202
+        },
+        {
+          "key": "2026-05-03|Falls Church|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 4
+        },
+        {
+          "key": "2026-05-03|Falls Church|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 2
+        },
+        {
+          "key": "2026-05-03|Falls Church|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 17
+        },
+        {
+          "key": "2026-05-03|Falls Church|",
+          "field": "kids",
+          "previous": 0,
+          "value": 34
+        },
+        {
+          "key": "2026-05-03|Flowers|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 4
+        },
+        {
+          "key": "2026-05-03|Flowers|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 2
+        },
+        {
+          "key": "2026-05-03|Flowers|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 15
+        },
+        {
+          "key": "2026-05-03|Flowers|",
+          "field": "kids",
+          "previous": 0,
+          "value": 122
+        },
+        {
+          "key": "2026-05-03|Mint Hill|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 4
+        },
+        {
+          "key": "2026-05-03|Mint Hill|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 9
+        },
+        {
+          "key": "2026-05-03|Mint Hill|",
+          "field": "kids",
+          "previous": 0,
+          "value": 120
+        },
+        {
+          "key": "2026-05-03|North Meck|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 19
+        },
+        {
+          "key": "2026-05-03|North Meck|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 13
+        },
+        {
+          "key": "2026-05-03|North Meck|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 54
+        },
+        {
+          "key": "2026-05-03|North Meck|",
+          "field": "kids",
+          "previous": 0,
+          "value": 258
+        },
+        {
+          "key": "2026-05-03|Silver Spring|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 2
+        },
+        {
+          "key": "2026-05-03|Silver Spring|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 3
+        },
+        {
+          "key": "2026-05-03|Silver Spring|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 12
+        },
+        {
+          "key": "2026-05-03|Silver Spring|",
+          "field": "kids",
+          "previous": 0,
+          "value": 56
+        },
+        {
+          "key": "2026-05-03|UBC|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 3
+        },
+        {
+          "key": "2026-05-03|UBC|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 4
+        },
+        {
+          "key": "2026-05-03|UBC|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 14
+        },
+        {
+          "key": "2026-05-03|UBC|",
+          "field": "kids",
+          "previous": 0,
+          "value": 64
+        },
+        {
+          "key": "2026-05-10|BWI|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 15
+        },
+        {
+          "key": "2026-05-10|BWI|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 10
+        },
+        {
+          "key": "2026-05-10|BWI|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 62
+        },
+        {
+          "key": "2026-05-10|BWI|",
+          "field": "kids",
+          "previous": 0,
+          "value": 581
+        },
+        {
+          "key": "2026-05-10|BWI|",
+          "field": "baptism",
+          "previous": 0,
+          "value": 54
+        },
+        {
+          "key": "2026-05-10|Columbia|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 3
+        },
+        {
+          "key": "2026-05-10|Columbia|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 3
+        },
+        {
+          "key": "2026-05-10|Columbia|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 15
+        },
+        {
+          "key": "2026-05-10|Columbia|",
+          "field": "kids",
+          "previous": 0,
+          "value": 231
+        },
+        {
+          "key": "2026-05-10|Columbia|",
+          "field": "baptism",
+          "previous": 0,
+          "value": 13
+        },
+        {
+          "key": "2026-05-10|Falls Church|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 12
+        },
+        {
+          "key": "2026-05-10|Falls Church|",
+          "field": "kids",
+          "previous": 0,
+          "value": 61
+        },
+        {
+          "key": "2026-05-10|Falls Church|",
+          "field": "baptism",
+          "previous": 0,
+          "value": 5
+        },
+        {
+          "key": "2026-05-10|Flowers|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 2
+        },
+        {
+          "key": "2026-05-10|Flowers|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 1
+        },
+        {
+          "key": "2026-05-10|Flowers|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 9
+        },
+        {
+          "key": "2026-05-10|Flowers|",
+          "field": "kids",
+          "previous": 0,
+          "value": 142
+        },
+        {
+          "key": "2026-05-10|Flowers|",
+          "field": "baptism",
+          "previous": 0,
+          "value": 17
+        },
+        {
+          "key": "2026-05-10|Mint Hill|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 6
+        },
+        {
+          "key": "2026-05-10|Mint Hill|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 8
+        },
+        {
+          "key": "2026-05-10|Mint Hill|",
+          "field": "kids",
+          "previous": 0,
+          "value": 138
+        },
+        {
+          "key": "2026-05-10|North Meck|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 13
+        },
+        {
+          "key": "2026-05-10|North Meck|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 7
+        },
+        {
+          "key": "2026-05-10|North Meck|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 32
+        },
+        {
+          "key": "2026-05-10|North Meck|",
+          "field": "kids",
+          "previous": 0,
+          "value": 240
+        },
+        {
+          "key": "2026-05-10|North Meck|",
+          "field": "baptism",
+          "previous": 0,
+          "value": 23
+        },
+        {
+          "key": "2026-05-10|Silver Spring|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 1
+        },
+        {
+          "key": "2026-05-10|Silver Spring|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 1
+        },
+        {
+          "key": "2026-05-10|Silver Spring|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 4
+        },
+        {
+          "key": "2026-05-10|Silver Spring|",
+          "field": "kids",
+          "previous": 0,
+          "value": 76
+        },
+        {
+          "key": "2026-05-10|Silver Spring|",
+          "field": "baptism",
+          "previous": 0,
+          "value": 3
+        },
+        {
+          "key": "2026-05-10|UBC|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 2
+        },
+        {
+          "key": "2026-05-10|UBC|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 1
+        },
+        {
+          "key": "2026-05-10|UBC|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 4
+        },
+        {
+          "key": "2026-05-10|UBC|",
+          "field": "kids",
+          "previous": 0,
+          "value": 79
+        },
+        {
+          "key": "2026-05-10|UBC|",
+          "field": "baptism",
+          "previous": 0,
+          "value": 7
+        },
+        {
+          "key": "2026-05-17|BWI|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 17
+        },
+        {
+          "key": "2026-05-17|BWI|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 16
+        },
+        {
+          "key": "2026-05-17|BWI|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 68
+        },
+        {
+          "key": "2026-05-17|BWI|",
+          "field": "kids",
+          "previous": 0,
+          "value": 504
+        },
+        {
+          "key": "2026-05-17|Columbia|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 11
+        },
+        {
+          "key": "2026-05-17|Columbia|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 6
+        },
+        {
+          "key": "2026-05-17|Columbia|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 16
+        },
+        {
+          "key": "2026-05-17|Columbia|",
+          "field": "kids",
+          "previous": 0,
+          "value": 166
+        },
+        {
+          "key": "2026-05-17|Falls Church|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 2
+        },
+        {
+          "key": "2026-05-17|Falls Church|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 2
+        },
+        {
+          "key": "2026-05-17|Falls Church|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 9
+        },
+        {
+          "key": "2026-05-17|Falls Church|",
+          "field": "kids",
+          "previous": 0,
+          "value": 49
+        },
+        {
+          "key": "2026-05-17|Flowers|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 6
+        },
+        {
+          "key": "2026-05-17|Flowers|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 5
+        },
+        {
+          "key": "2026-05-17|Flowers|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 14
+        },
+        {
+          "key": "2026-05-17|Flowers|",
+          "field": "kids",
+          "previous": 0,
+          "value": 154
+        },
+        {
+          "key": "2026-05-17|Mint Hill|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 1
+        },
+        {
+          "key": "2026-05-17|Mint Hill|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 8
+        },
+        {
+          "key": "2026-05-17|Mint Hill|",
+          "field": "kids",
+          "previous": 0,
+          "value": 113
+        },
+        {
+          "key": "2026-05-17|North Meck|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 6
+        },
+        {
+          "key": "2026-05-17|North Meck|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 2
+        },
+        {
+          "key": "2026-05-17|North Meck|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 18
+        },
+        {
+          "key": "2026-05-17|North Meck|",
+          "field": "kids",
+          "previous": 0,
+          "value": 246
+        },
+        {
+          "key": "2026-05-17|Silver Spring|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 1
+        },
+        {
+          "key": "2026-05-17|Silver Spring|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 1
+        },
+        {
+          "key": "2026-05-17|Silver Spring|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 12
+        },
+        {
+          "key": "2026-05-17|Silver Spring|",
+          "field": "kids",
+          "previous": 0,
+          "value": 75
+        },
+        {
+          "key": "2026-05-17|UBC|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 2
+        },
+        {
+          "key": "2026-05-17|UBC|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 1
+        },
+        {
+          "key": "2026-05-17|UBC|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 5
+        },
+        {
+          "key": "2026-05-17|UBC|",
+          "field": "kids",
+          "previous": 0,
+          "value": 91
+        },
+        {
+          "key": "2026-05-24|BWI|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 21
+        },
+        {
+          "key": "2026-05-24|BWI|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 18
+        },
+        {
+          "key": "2026-05-24|BWI|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 70
+        },
+        {
+          "key": "2026-05-24|BWI|",
+          "field": "kids",
+          "previous": 0,
+          "value": 505
+        },
+        {
+          "key": "2026-05-24|Columbia|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 7
+        },
+        {
+          "key": "2026-05-24|Columbia|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 5
+        },
+        {
+          "key": "2026-05-24|Columbia|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 21
+        },
+        {
+          "key": "2026-05-24|Columbia|",
+          "field": "kids",
+          "previous": 0,
+          "value": 226
+        },
+        {
+          "key": "2026-05-24|Falls Church|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 1
+        },
+        {
+          "key": "2026-05-24|Falls Church|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 1
+        },
+        {
+          "key": "2026-05-24|Falls Church|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 13
+        },
+        {
+          "key": "2026-05-24|Falls Church|",
+          "field": "kids",
+          "previous": 0,
+          "value": 47
+        },
+        {
+          "key": "2026-05-24|Flowers|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 8
+        },
+        {
+          "key": "2026-05-24|Flowers|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 6
+        },
+        {
+          "key": "2026-05-24|Flowers|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 8
+        },
+        {
+          "key": "2026-05-24|Flowers|",
+          "field": "kids",
+          "previous": 0,
+          "value": 106
+        },
+        {
+          "key": "2026-05-24|Mint Hill|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 1
+        },
+        {
+          "key": "2026-05-24|Mint Hill|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 3
+        },
+        {
+          "key": "2026-05-24|Mint Hill|",
+          "field": "kids",
+          "previous": 0,
+          "value": 129
+        },
+        {
+          "key": "2026-05-24|North Meck|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 5
+        },
+        {
+          "key": "2026-05-24|North Meck|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 2
+        },
+        {
+          "key": "2026-05-24|North Meck|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 24
+        },
+        {
+          "key": "2026-05-24|North Meck|",
+          "field": "kids",
+          "previous": 0,
+          "value": 230
+        },
+        {
+          "key": "2026-05-24|Silver Spring|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 4
+        },
+        {
+          "key": "2026-05-24|Silver Spring|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 1
+        },
+        {
+          "key": "2026-05-24|Silver Spring|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 10
+        },
+        {
+          "key": "2026-05-24|Silver Spring|",
+          "field": "kids",
+          "previous": 0,
+          "value": 59
+        },
+        {
+          "key": "2026-05-24|UBC|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 3
+        },
+        {
+          "key": "2026-05-24|UBC|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 5
+        },
+        {
+          "key": "2026-05-24|UBC|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 7
+        },
+        {
+          "key": "2026-05-24|UBC|",
+          "field": "kids",
+          "previous": 0,
+          "value": 66
+        },
+        {
+          "key": "2026-05-31|BWI|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 16
+        },
+        {
+          "key": "2026-05-31|BWI|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 15
+        },
+        {
+          "key": "2026-05-31|BWI|",
+          "field": "kids",
+          "previous": 0,
+          "value": 516
+        },
+        {
+          "key": "2026-05-31|Columbia|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 6
+        },
+        {
+          "key": "2026-05-31|Columbia|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 4
+        },
+        {
+          "key": "2026-05-31|Columbia|",
+          "field": "kids",
+          "previous": 0,
+          "value": 219
+        },
+        {
+          "key": "2026-05-31|Falls Church|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 6
+        },
+        {
+          "key": "2026-05-31|Falls Church|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 1
+        },
+        {
+          "key": "2026-05-31|Falls Church|",
+          "field": "kids",
+          "previous": 0,
+          "value": 42
+        },
+        {
+          "key": "2026-05-31|Flowers|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 3
+        },
+        {
+          "key": "2026-05-31|Flowers|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 4
+        },
+        {
+          "key": "2026-05-31|Flowers|",
+          "field": "kids",
+          "previous": 0,
+          "value": 125
+        },
+        {
+          "key": "2026-05-31|Mint Hill|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 1
+        },
+        {
+          "key": "2026-05-31|Mint Hill|",
+          "field": "kids",
+          "previous": 0,
+          "value": 122
+        },
+        {
+          "key": "2026-05-31|North Meck|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 6
+        },
+        {
+          "key": "2026-05-31|North Meck|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 6
+        },
+        {
+          "key": "2026-05-31|North Meck|",
+          "field": "kids",
+          "previous": 0,
+          "value": 245
+        },
+        {
+          "key": "2026-05-31|Silver Spring|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 1
+        },
+        {
+          "key": "2026-05-31|Silver Spring|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 1
+        },
+        {
+          "key": "2026-05-31|Silver Spring|",
+          "field": "kids",
+          "previous": 0,
+          "value": 69
+        },
+        {
+          "key": "2026-05-31|UBC|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 4
+        },
+        {
+          "key": "2026-05-31|UBC|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 3
+        },
+        {
+          "key": "2026-05-31|UBC|",
+          "field": "kids",
+          "previous": 0,
+          "value": 70
+        },
+        {
+          "key": "2026-06-07|BWI|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 19
+        },
+        {
+          "key": "2026-06-07|BWI|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 16
+        },
+        {
+          "key": "2026-06-07|BWI|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 65
+        },
+        {
+          "key": "2026-06-07|BWI|",
+          "field": "kids",
+          "previous": 0,
+          "value": 551
+        },
+        {
+          "key": "2026-06-07|Columbia|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 9
+        },
+        {
+          "key": "2026-06-07|Columbia|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 5
+        },
+        {
+          "key": "2026-06-07|Columbia|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 12
+        },
+        {
+          "key": "2026-06-07|Columbia|",
+          "field": "kids",
+          "previous": 0,
+          "value": 206
+        },
+        {
+          "key": "2026-06-07|Falls Church|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 7
+        },
+        {
+          "key": "2026-06-07|Falls Church|",
+          "field": "kids",
+          "previous": 0,
+          "value": 58
+        },
+        {
+          "key": "2026-06-07|Flowers|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 3
+        },
+        {
+          "key": "2026-06-07|Flowers|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 1
+        },
+        {
+          "key": "2026-06-07|Flowers|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 11
+        },
+        {
+          "key": "2026-06-07|Flowers|",
+          "field": "kids",
+          "previous": 0,
+          "value": 124
+        },
+        {
+          "key": "2026-06-07|Mint Hill|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 4
+        },
+        {
+          "key": "2026-06-07|Mint Hill|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 1
+        },
+        {
+          "key": "2026-06-07|Mint Hill|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 13
+        },
+        {
+          "key": "2026-06-07|Mint Hill|",
+          "field": "kids",
+          "previous": 0,
+          "value": 127
+        },
+        {
+          "key": "2026-06-07|North Meck|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 9
+        },
+        {
+          "key": "2026-06-07|North Meck|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 8
+        },
+        {
+          "key": "2026-06-07|North Meck|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 17
+        },
+        {
+          "key": "2026-06-07|North Meck|",
+          "field": "kids",
+          "previous": 0,
+          "value": 232
+        },
+        {
+          "key": "2026-06-07|Silver Spring|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 2
+        },
+        {
+          "key": "2026-06-07|Silver Spring|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 1
+        },
+        {
+          "key": "2026-06-07|Silver Spring|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 3
+        },
+        {
+          "key": "2026-06-07|Silver Spring|",
+          "field": "kids",
+          "previous": 0,
+          "value": 72
+        },
+        {
+          "key": "2026-06-07|UBC|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 2
+        },
+        {
+          "key": "2026-06-07|UBC|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 3
+        },
+        {
+          "key": "2026-06-07|UBC|",
+          "field": "kids",
+          "previous": 0,
+          "value": 76
+        },
+        {
+          "key": "2026-06-14|BWI|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 13
+        },
+        {
+          "key": "2026-06-14|BWI|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 10
+        },
+        {
+          "key": "2026-06-14|BWI|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 42
+        },
+        {
+          "key": "2026-06-14|BWI|",
+          "field": "kids",
+          "previous": 0,
+          "value": 419
+        },
+        {
+          "key": "2026-06-14|BWI|",
+          "field": "baptism",
+          "previous": 0,
+          "value": 49
+        },
+        {
+          "key": "2026-06-14|Columbia|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 6
+        },
+        {
+          "key": "2026-06-14|Columbia|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 2
+        },
+        {
+          "key": "2026-06-14|Columbia|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 15
+        },
+        {
+          "key": "2026-06-14|Columbia|",
+          "field": "kids",
+          "previous": 0,
+          "value": 191
+        },
+        {
+          "key": "2026-06-14|Columbia|",
+          "field": "baptism",
+          "previous": 0,
+          "value": 26
+        },
+        {
+          "key": "2026-06-14|Falls Church|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 2
+        },
+        {
+          "key": "2026-06-14|Falls Church|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 10
+        },
+        {
+          "key": "2026-06-14|Falls Church|",
+          "field": "kids",
+          "previous": 0,
+          "value": 48
+        },
+        {
+          "key": "2026-06-14|Falls Church|",
+          "field": "baptism",
+          "previous": 0,
+          "value": 4
+        },
+        {
+          "key": "2026-06-14|Flowers|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 5
+        },
+        {
+          "key": "2026-06-14|Flowers|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 5
+        },
+        {
+          "key": "2026-06-14|Flowers|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 13
+        },
+        {
+          "key": "2026-06-14|Flowers|",
+          "field": "kids",
+          "previous": 0,
+          "value": 132
+        },
+        {
+          "key": "2026-06-14|Flowers|",
+          "field": "baptism",
+          "previous": 0,
+          "value": 8
+        },
+        {
+          "key": "2026-06-14|Mint Hill|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 1
+        },
+        {
+          "key": "2026-06-14|Mint Hill|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 1
+        },
+        {
+          "key": "2026-06-14|Mint Hill|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 9
+        },
+        {
+          "key": "2026-06-14|Mint Hill|",
+          "field": "kids",
+          "previous": 0,
+          "value": 115
+        },
+        {
+          "key": "2026-06-14|Mint Hill|",
+          "field": "baptism",
+          "previous": 0,
+          "value": 10
+        },
+        {
+          "key": "2026-06-14|North Meck|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 10
+        },
+        {
+          "key": "2026-06-14|North Meck|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 6
+        },
+        {
+          "key": "2026-06-14|North Meck|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 18
+        },
+        {
+          "key": "2026-06-14|North Meck|",
+          "field": "kids",
+          "previous": 0,
+          "value": 240
+        },
+        {
+          "key": "2026-06-14|North Meck|",
+          "field": "baptism",
+          "previous": 0,
+          "value": 27
+        },
+        {
+          "key": "2026-06-14|Silver Spring|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 11
+        },
+        {
+          "key": "2026-06-14|Silver Spring|",
+          "field": "kids",
+          "previous": 0,
+          "value": 63
+        },
+        {
+          "key": "2026-06-14|Silver Spring|",
+          "field": "baptism",
+          "previous": 0,
+          "value": 7
+        },
+        {
+          "key": "2026-06-14|UBC|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 3
+        },
+        {
+          "key": "2026-06-14|UBC|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 5
+        },
+        {
+          "key": "2026-06-14|UBC|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 5
+        },
+        {
+          "key": "2026-06-14|UBC|",
+          "field": "kids",
+          "previous": 0,
+          "value": 79
+        },
+        {
+          "key": "2026-06-14|UBC|",
+          "field": "baptism",
+          "previous": 0,
+          "value": 11
+        },
+        {
+          "key": "2026-06-21|BWI|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 9
+        },
+        {
+          "key": "2026-06-21|BWI|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 9
+        },
+        {
+          "key": "2026-06-21|BWI|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 33
+        },
+        {
+          "key": "2026-06-21|BWI|",
+          "field": "kids",
+          "previous": 0,
+          "value": 417
+        },
+        {
+          "key": "2026-06-21|Columbia|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 5
+        },
+        {
+          "key": "2026-06-21|Columbia|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 8
+        },
+        {
+          "key": "2026-06-21|Columbia|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 16
+        },
+        {
+          "key": "2026-06-21|Columbia|",
+          "field": "kids",
+          "previous": 0,
+          "value": 198
+        },
+        {
+          "key": "2026-06-21|Falls Church|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 2
+        },
+        {
+          "key": "2026-06-21|Falls Church|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 3
+        },
+        {
+          "key": "2026-06-21|Falls Church|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 6
+        },
+        {
+          "key": "2026-06-21|Falls Church|",
+          "field": "kids",
+          "previous": 0,
+          "value": 42
+        },
+        {
+          "key": "2026-06-21|Flowers|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 3
+        },
+        {
+          "key": "2026-06-21|Flowers|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 1
+        },
+        {
+          "key": "2026-06-21|Flowers|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 7
+        },
+        {
+          "key": "2026-06-21|Flowers|",
+          "field": "kids",
+          "previous": 0,
+          "value": 95
+        },
+        {
+          "key": "2026-06-21|Mint Hill|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 1
+        },
+        {
+          "key": "2026-06-21|Mint Hill|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 1
+        },
+        {
+          "key": "2026-06-21|Mint Hill|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 5
+        },
+        {
+          "key": "2026-06-21|Mint Hill|",
+          "field": "kids",
+          "previous": 0,
+          "value": 108
+        },
+        {
+          "key": "2026-06-21|North Meck|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 7
+        },
+        {
+          "key": "2026-06-21|North Meck|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 8
+        },
+        {
+          "key": "2026-06-21|North Meck|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 22
+        },
+        {
+          "key": "2026-06-21|North Meck|",
+          "field": "kids",
+          "previous": 0,
+          "value": 220
+        },
+        {
+          "key": "2026-06-21|Silver Spring|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 7
+        },
+        {
+          "key": "2026-06-21|Silver Spring|",
+          "field": "kids",
+          "previous": 0,
+          "value": 48
+        },
+        {
+          "key": "2026-06-21|UBC|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 7
+        },
+        {
+          "key": "2026-06-21|UBC|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 3
+        },
+        {
+          "key": "2026-06-21|UBC|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 5
+        },
+        {
+          "key": "2026-06-21|UBC|",
+          "field": "kids",
+          "previous": 0,
+          "value": 79
+        },
+        {
+          "key": "2026-06-28|BWI|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 12
+        },
+        {
+          "key": "2026-06-28|BWI|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 11
+        },
+        {
+          "key": "2026-06-28|BWI|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 37
+        },
+        {
+          "key": "2026-06-28|BWI|",
+          "field": "kids",
+          "previous": 0,
+          "value": 371
+        },
+        {
+          "key": "2026-06-28|Columbia|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 8
+        },
+        {
+          "key": "2026-06-28|Columbia|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 4
+        },
+        {
+          "key": "2026-06-28|Columbia|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 12
+        },
+        {
+          "key": "2026-06-28|Columbia|",
+          "field": "kids",
+          "previous": 0,
+          "value": 157
+        },
+        {
+          "key": "2026-06-28|Falls Church|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 8
+        },
+        {
+          "key": "2026-06-28|Falls Church|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 4
+        },
+        {
+          "key": "2026-06-28|Falls Church|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 6
+        },
+        {
+          "key": "2026-06-28|Falls Church|",
+          "field": "kids",
+          "previous": 0,
+          "value": 32
+        },
+        {
+          "key": "2026-06-28|Flowers|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 3
+        },
+        {
+          "key": "2026-06-28|Flowers|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 2
+        },
+        {
+          "key": "2026-06-28|Flowers|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 16
+        },
+        {
+          "key": "2026-06-28|Flowers|",
+          "field": "kids",
+          "previous": 0,
+          "value": 102
+        },
+        {
+          "key": "2026-06-28|Mint Hill|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 6
+        },
+        {
+          "key": "2026-06-28|Mint Hill|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 2
+        },
+        {
+          "key": "2026-06-28|Mint Hill|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 7
+        },
+        {
+          "key": "2026-06-28|Mint Hill|",
+          "field": "kids",
+          "previous": 0,
+          "value": 100
+        },
+        {
+          "key": "2026-06-28|North Meck|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 16
+        },
+        {
+          "key": "2026-06-28|North Meck|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 8
+        },
+        {
+          "key": "2026-06-28|North Meck|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 53
+        },
+        {
+          "key": "2026-06-28|North Meck|",
+          "field": "kids",
+          "previous": 0,
+          "value": 241
+        },
+        {
+          "key": "2026-06-28|Silver Spring|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 2
+        },
+        {
+          "key": "2026-06-28|Silver Spring|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 2
+        },
+        {
+          "key": "2026-06-28|Silver Spring|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 10
+        },
+        {
+          "key": "2026-06-28|Silver Spring|",
+          "field": "kids",
+          "previous": 0,
+          "value": 45
+        },
+        {
+          "key": "2026-06-28|UBC|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 2
+        },
+        {
+          "key": "2026-06-28|UBC|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 9
+        },
+        {
+          "key": "2026-06-28|UBC|",
+          "field": "kids",
+          "previous": 0,
+          "value": 75
+        },
+        {
+          "key": "2026-07-05|Columbia|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 6
+        },
+        {
+          "key": "2026-07-05|Columbia|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 7
+        },
+        {
+          "key": "2026-07-05|Columbia|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 23
+        },
+        {
+          "key": "2026-07-05|Columbia|",
+          "field": "kids",
+          "previous": 0,
+          "value": 384
+        },
+        {
+          "key": "2026-07-05|Falls Church|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 5
+        },
+        {
+          "key": "2026-07-05|Falls Church|",
+          "field": "kids",
+          "previous": 0,
+          "value": 27
+        },
+        {
+          "key": "2026-07-05|Flowers|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 1
+        },
+        {
+          "key": "2026-07-05|Flowers|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 1
+        },
+        {
+          "key": "2026-07-05|Flowers|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 4
+        },
+        {
+          "key": "2026-07-05|Flowers|",
+          "field": "kids",
+          "previous": 0,
+          "value": 96
+        },
+        {
+          "key": "2026-07-05|Mint Hill|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 3
+        },
+        {
+          "key": "2026-07-05|Mint Hill|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 2
+        },
+        {
+          "key": "2026-07-05|Mint Hill|",
+          "field": "kids",
+          "previous": 0,
+          "value": 98
+        },
+        {
+          "key": "2026-07-05|North Meck|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 7
+        },
+        {
+          "key": "2026-07-05|North Meck|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 7
+        },
+        {
+          "key": "2026-07-05|North Meck|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 30
+        },
+        {
+          "key": "2026-07-05|North Meck|",
+          "field": "kids",
+          "previous": 0,
+          "value": 194
+        },
+        {
+          "key": "2026-07-05|Silver Spring|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 2
+        },
+        {
+          "key": "2026-07-05|Silver Spring|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 7
+        },
+        {
+          "key": "2026-07-05|Silver Spring|",
+          "field": "kids",
+          "previous": 0,
+          "value": 42
+        },
+        {
+          "key": "2026-07-05|UBC|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 6
+        },
+        {
+          "key": "2026-07-05|UBC|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 4
+        },
+        {
+          "key": "2026-07-05|UBC|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 8
+        },
+        {
+          "key": "2026-07-05|UBC|",
+          "field": "kids",
+          "previous": 0,
+          "value": 77
+        },
+        {
+          "key": "2026-07-12|BWI|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 17
+        },
+        {
+          "key": "2026-07-12|BWI|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 7
+        },
+        {
+          "key": "2026-07-12|BWI|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 46
+        },
+        {
+          "key": "2026-07-12|BWI|",
+          "field": "kids",
+          "previous": 0,
+          "value": 442
+        },
+        {
+          "key": "2026-07-12|BWI|",
+          "field": "baptism",
+          "previous": 0,
+          "value": 59
+        },
+        {
+          "key": "2026-07-12|Columbia|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 7
+        },
+        {
+          "key": "2026-07-12|Columbia|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 6
+        },
+        {
+          "key": "2026-07-12|Columbia|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 12
+        },
+        {
+          "key": "2026-07-12|Columbia|",
+          "field": "kids",
+          "previous": 0,
+          "value": 192
+        },
+        {
+          "key": "2026-07-12|Columbia|",
+          "field": "baptism",
+          "previous": 0,
+          "value": 6
+        },
+        {
+          "key": "2026-07-12|Falls Church|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 7
+        },
+        {
+          "key": "2026-07-12|Falls Church|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 7
+        },
+        {
+          "key": "2026-07-12|Falls Church|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 6
+        },
+        {
+          "key": "2026-07-12|Falls Church|",
+          "field": "kids",
+          "previous": 0,
+          "value": 40
+        },
+        {
+          "key": "2026-07-12|Falls Church|",
+          "field": "baptism",
+          "previous": 0,
+          "value": 2
+        },
+        {
+          "key": "2026-07-12|Flowers|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 3
+        },
+        {
+          "key": "2026-07-12|Flowers|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 1
+        },
+        {
+          "key": "2026-07-12|Flowers|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 9
+        },
+        {
+          "key": "2026-07-12|Flowers|",
+          "field": "kids",
+          "previous": 0,
+          "value": 74
+        },
+        {
+          "key": "2026-07-12|Flowers|",
+          "field": "baptism",
+          "previous": 0,
+          "value": 13
+        },
+        {
+          "key": "2026-07-12|Mint Hill|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 9
+        },
+        {
+          "key": "2026-07-12|Mint Hill|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 6
+        },
+        {
+          "key": "2026-07-12|Mint Hill|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 4
+        },
+        {
+          "key": "2026-07-12|Mint Hill|",
+          "field": "kids",
+          "previous": 0,
+          "value": 124
+        },
+        {
+          "key": "2026-07-12|Mint Hill|",
+          "field": "baptism",
+          "previous": 0,
+          "value": 7
+        },
+        {
+          "key": "2026-07-12|North Meck|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 21
+        },
+        {
+          "key": "2026-07-12|North Meck|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 29
+        },
+        {
+          "key": "2026-07-12|North Meck|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 42
+        },
+        {
+          "key": "2026-07-12|North Meck|",
+          "field": "kids",
+          "previous": 0,
+          "value": 218
+        },
+        {
+          "key": "2026-07-12|North Meck|",
+          "field": "baptism",
+          "previous": 0,
+          "value": 27
+        },
+        {
+          "key": "2026-07-12|Silver Spring|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 4
+        },
+        {
+          "key": "2026-07-12|Silver Spring|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 3
+        },
+        {
+          "key": "2026-07-12|Silver Spring|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 4
+        },
+        {
+          "key": "2026-07-12|Silver Spring|",
+          "field": "kids",
+          "previous": 0,
+          "value": 59
+        },
+        {
+          "key": "2026-07-12|Silver Spring|",
+          "field": "baptism",
+          "previous": 0,
+          "value": 3
+        },
+        {
+          "key": "2026-07-12|UBC|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 9
+        },
+        {
+          "key": "2026-07-12|UBC|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 7
+        },
+        {
+          "key": "2026-07-12|UBC|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 11
+        },
+        {
+          "key": "2026-07-12|UBC|",
+          "field": "kids",
+          "previous": 0,
+          "value": 64
+        },
+        {
+          "key": "2026-07-12|UBC|",
+          "field": "baptism",
+          "previous": 0,
+          "value": 9
+        },
+        {
+          "key": "2026-07-19|BWI|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 22
+        },
+        {
+          "key": "2026-07-19|BWI|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 18
+        },
+        {
+          "key": "2026-07-19|BWI|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 32
+        },
+        {
+          "key": "2026-07-19|BWI|",
+          "field": "kids",
+          "previous": 0,
+          "value": 495
+        },
+        {
+          "key": "2026-07-19|Columbia|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 9
+        },
+        {
+          "key": "2026-07-19|Columbia|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 10
+        },
+        {
+          "key": "2026-07-19|Columbia|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 11
+        },
+        {
+          "key": "2026-07-19|Columbia|",
+          "field": "kids",
+          "previous": 0,
+          "value": 166
+        },
+        {
+          "key": "2026-07-19|Falls Church|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 2
+        },
+        {
+          "key": "2026-07-19|Falls Church|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 3
+        },
+        {
+          "key": "2026-07-19|Falls Church|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 3
+        },
+        {
+          "key": "2026-07-19|Falls Church|",
+          "field": "kids",
+          "previous": 0,
+          "value": 33
+        },
+        {
+          "key": "2026-07-19|Flowers|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 3
+        },
+        {
+          "key": "2026-07-19|Flowers|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 1
+        },
+        {
+          "key": "2026-07-19|Flowers|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 9
+        },
+        {
+          "key": "2026-07-19|Flowers|",
+          "field": "kids",
+          "previous": 0,
+          "value": 102
+        },
+        {
+          "key": "2026-07-19|Mint Hill|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 6
+        },
+        {
+          "key": "2026-07-19|Mint Hill|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 1
+        },
+        {
+          "key": "2026-07-19|Mint Hill|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 11
+        },
+        {
+          "key": "2026-07-19|Mint Hill|",
+          "field": "kids",
+          "previous": 0,
+          "value": 121
+        },
+        {
+          "key": "2026-07-19|North Meck|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 9
+        },
+        {
+          "key": "2026-07-19|North Meck|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 5
+        },
+        {
+          "key": "2026-07-19|North Meck|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 28
+        },
+        {
+          "key": "2026-07-19|North Meck|",
+          "field": "kids",
+          "previous": 0,
+          "value": 136
+        },
+        {
+          "key": "2026-07-19|Silver Spring|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 2
+        },
+        {
+          "key": "2026-07-19|Silver Spring|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 7
+        },
+        {
+          "key": "2026-07-19|Silver Spring|",
+          "field": "kids",
+          "previous": 0,
+          "value": 45
+        },
+        {
+          "key": "2026-07-19|UBC|",
+          "field": "first_time_guests",
+          "previous": 0,
+          "value": 8
+        },
+        {
+          "key": "2026-07-19|UBC|",
+          "field": "salvations",
+          "previous": 0,
+          "value": 2
+        },
+        {
+          "key": "2026-07-19|UBC|",
+          "field": "growth_track",
+          "previous": 0,
+          "value": 10
+        },
+        {
+          "key": "2026-07-19|UBC|",
+          "field": "kids",
+          "previous": 0,
+          "value": 80
+        }
+      ]
+    }
+  ]
+}
